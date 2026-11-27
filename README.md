@@ -1,393 +1,193 @@
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" /> Hi there, I'm Ravneet Kaur
-
 <div align="center">
 
-<!-- Animated Header -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:FF6B9D,100:C44569&height=300&section=header&text=Python%20Developer%20%7C%20AI%2FML%20Specialist&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Transforming%20Data%20into%20Insights%20and%20Building%20Intelligent%20Systems&descAlign=center&descAlignY=60)
+<!-- Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,50:0f172a,100:0891b2&height=240&section=header&text=Ravneet%20Kaur&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Python%20Developer%20%7C%20AI%2FML%20Specialist%20%7C%20Technical%20Trainer&descSize=20&descColor=22d3ee&descAlignY=58" width="100%" alt="Ravneet Kaur Header"/>
 
-<!-- Animated Header -->
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=FF6B9D&background=0D111700&center=true&vCenter=true&width=1000&height=100&lines=👋+Welcome+to+Ravneet+Kaur's+GitHub+Profile;🐍+Python+Developer+%7C+AI%2FML+Specialist;🧠+Building+Intelligent+Data-Driven+Solutions)
+<!-- Typing Animation -->
+<a href="https://ravneetkour.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=850&lines=%F0%9F%9A%80+Welcome+to+my+Official+Portfolio+Repository;%F0%9F%A7%A0+Python+Developer+%7C+AI%2FML+Specialist;%F0%9F%8E%93+1%2C000%2B+Students+Trained+%26+Mentored;%E2%9A%A1+Building+Scalable+Data-Driven+Intelligent+Systems" alt="Typing SVG" />
+</a>
 
-<!-- Dynamic Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&multiline=true&width=900&height=120&lines=🐍+Python+Developer+%7C+AI%2FML+Engineer;🤖+Machine+Learning+%26+Data+Science;📊+Transforming+Data+into+Insights;🧠+Building+Intelligent+Systems)](https://git.io/typing-svg)
-
-<br>
-
-<!-- Professional Badges -->
 <p align="center">
+  <a href="https://ravneetkour.github.io/">
+    <img src="https://img.shields.io/badge/Live_Portfolio-ravneetkour.github.io-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Live Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/ravneet-kaur-nagi">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/sponsors/ravneetkour">
-    <img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=EA4AAA" alt="Sponsor" />
+  <a href="https://huggingface.co/missravneetkaur">
+    <img src="https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=black" alt="Hugging Face" />
   </a>
-  <a href="mailto:ravneetkaur@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email" />
+  <a href="mailto:ravneetkaur62429@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-    <a href="https://huggingface.co/missravneetkaur">
-    <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&labelColor=FFD21E&color=FF6B35" alt="Hugging Face" />
+  <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
 </p>
 
-<!-- Profile Views Counter -->
+<!-- Badges Grid -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ravneetkour&label=Profile%20Views&color=FF6B9D&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ravneetkour?label=Followers&style=flat-square&color=FF6B9D" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Status-Live_on_GitHub_Pages-success?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages Status" />
+  <img src="https://img.shields.io/badge/Mentorship-1000%2B_Students_Trained-blueviolet?style=flat-square&logo=academia&logoColor=white" alt="Students Mentored" />
+  <img src="https://img.shields.io/badge/Contact_Delivery-Formspree_AJAX-ff5722?style=flat-square&logo=mailgun&logoColor=white" alt="Formspree Integrated" />
+  <img src="https://img.shields.io/badge/SEO-Schema.org_JSON--LD-00C853?style=flat-square&logo=google&logoColor=white" alt="SEO Optimized" />
+  <img src="https://img.shields.io/github/license/ravneetkour/ravneetkour.github.io?style=flat-square&color=gray" alt="License" />
 </p>
-
-<!-- Animated GIFs -->
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Coding GIF"/>
-
-<br clear="both"/>
 
 </div>
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> About Me
+## 📌 Executive Summary
 
-> ### **🎯 Passionate Software Developer & Tech Innovator**  
-> **📍 Currently based in Chandigarh, India**
+Welcome to the official repository powering **[ravneetkour.github.io](https://ravneetkour.github.io/)** — the production portfolio, live data workbench, and engineering showcase of **Ravneet Kaur**.
 
-<img align="right" alt="Developer" width="300" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"/>
+I am a **Python Developer**, **AI/ML Specialist**, and **Technical Trainer** based in Chandigarh, India. With deep expertise across machine learning architectures, statistical modeling, data pipelines, and full-stack software development, I build intelligent systems that convert raw data into actionable enterprise intelligence. As an educator and mentor, I have trained **over 1,000+ students** in Python programming, artificial intelligence, and applied data science.
 
-I'm a **dedicated Software Developer** who specializes in creating **elegant solutions**, **responsive web applications**, and **user-centric digital experiences**. With a strong foundation in both frontend and backend technologies, I enjoy tackling complex challenges and bringing innovative ideas to life through code.
+```python
+class RavneetKaur:
+    def __init__(self):
+        self.role = "Python Developer & AI/ML Specialist"
+        self.location = "Chandigarh, India 🇮🇳"
+        self.education = "B.Tech in Computer Science Engineering"
+        self.impact = "1,000+ Students Trained & Mentored"
+        self.core_domains = [
+            "Machine Learning & Deep Learning",
+            "Data Science & Predictive Modeling",
+            "Full-Stack Python Web Development",
+            "Data Pipeline Engineering & Visualization"
+        ]
 
-### 🌟 **What Defines Me**
-```javascript
-const ravneet = {
-    name: "Ravneet Kaur",
-    role: "Software Developer & Tech Enthusiast",
-    location: "India",
-    specialization: [
-        "Full-Stack Development",
-        "Web Applications",
-        "UI/UX Implementation",
-        "Problem Solving"
-    ],
-    currently_learning: [
-        "Advanced JavaScript Patterns",
-        "Cloud Technologies",
-        "DevOps Practices"
-    ],
-    fun_fact: "I debug code better with chai! ☕→💻"
-}
+    def current_status(self):
+        return "Open to high-impact ML engineering, full-stack, and consulting opportunities."
 ```
 
-### 🎯 **Core Strengths**
-<table>
-<tr>
-<td width="50%">
+---
 
-**🤖 AI/ML Development**
-- Machine learning model development
-- Deep learning & neural networks  
-- Data preprocessing & feature engineering
-- Model evaluation & optimization
+## ✨ Key Portfolio Highlights & Features
 
-</td>
-<td width="50%">
+This repository is engineered to deliver a world-class, responsive, and accessible user experience:
 
-**📊 Data Science**
-- Statistical analysis & visualization
-- Predictive modeling & forecasting
-- Big data processing & analysis
-- Business intelligence solutions
-
-</td>
-</tr>
-</table>
+* 🎨 **Modern Glassmorphic UI/UX**: Designed with dark/light mode CSS tokens, dynamic ambient glows, smooth scroll-spy navigation, and micro-interactions.
+* 📱 **Extremely Mobile-Friendly**:
+  * Touch-optimized slide-out mobile drawer with dedicated close actions and full touch targets (48px+).
+  * Horizontal touch-scrolling filter chips for skills, projects, and workbench tabs with hidden scrollbars.
+  * Clamped touch tooltips with auto-dismiss timers on SVG chart nodes.
+  * Form inputs styled at 16px to prevent iOS Safari auto-zoom.
+  * Floating "Back to Top" navigation toggle.
+* 📊 **Zero-Dependency Interactive Data Visualizations**: Custom client-side SVG time-series charts, category breakdown graphs, and live filtering engine for model analytics.
+* 🧪 **Interactive Code Workbench**: Multi-tab live code sandbox featuring production snippets in **Python ML Pipelines**, **Data Transformation**, and **REST API microservices**.
+* 📬 **Seamless Formspree Contact Integration**: Integrated with endpoint `https://formspree.io/f/xkjreael` using asynchronous AJAX `fetch()`, interactive button states, success/error toasts, honeypot spam suppression, and fallback email routing.
+* 🚀 **Comprehensive SEO & Structured Data Suite**:
+  * Schema.org JSON-LD graph (`ProfilePage`, `Person`, `WebSite`, `ItemList`, `FAQPage`).
+  * OpenGraph (1200x630px preview card) & Twitter Cards.
+  * Validated `sitemap.xml` and `robots.txt`.
+  * Dynamic on-page FAQ accordion answering recruiter and collaboration inquiries.
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Analytics
+## 🛠️ Technology Stack & Toolkit
 
 <div align="center">
 
-<!-- Stats and Languages -->
-<img height="200em" src="https://github-readme-stats.vercel.app/api?username=ravneetkour&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&card_width=400"/>
-<img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravneetkour&layout=compact&theme=radical&hide_border=true&card_width=400&langs_count=8"/>
+### 🤖 Machine Learning, Deep Learning & AI
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-<!-- GitHub Streak -->
+### 📊 Data Engineering & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### 💻 Web Engineering & Deployment
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+</div>
+
+---
+
+## 📂 Repository File Structure
+
+```text
+ravneetkour.github.io/
+├── index.html            # Main single-page application & portfolio
+├── 404.html              # Custom branded 404 error page
+├── sitemap.xml           # Search engine sitemap with canonical endpoints
+├── robots.txt            # Search crawler directives & sitemap location
+├── og-image.png          # High-resolution (1200x630) social sharing preview card
+├── README.md             # Repository documentation & professional profile
+└── assets/               # Local icons, resume PDF, and static resources
+```
+
+---
+
+## 💻 Local Development Setup
+
+To run or inspect the portfolio locally without any external dependencies or node modules:
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/ravneetkour/ravneetkour.github.io.git
+cd ravneetkour.github.io
+
+# 2. Start a lightweight local HTTP server (Python 3)
+python -m http.server 8000
+
+# 3. Open in your browser
+# Navigate to http://localhost:8000
+```
+
+Alternatively, open `index.html` using the **VS Code Live Server** extension.
+
+---
+
+## 📈 GitHub Statistics & Activity
+
+<div align="center">
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ravneetkour&theme=radical&hide_border=true&background=0d1117&stroke=FF6B9D&ring=FF6B9D&fire=C44569&currStreakLabel=FF6B9D" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ravneetkour&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&card_width=420" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravneetkour&layout=compact&theme=radical&hide_border=true&card_width=420&langs_count=8" alt="Top Languages" />
 </p>
 
-<!-- Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravneetkour&custom_title=Contribution%20Activity&bg_color=0d1117&color=FF6B9D&line=FF6B9D&point=C44569&area=true&hide_border=true" alt="Contribution Graph"/>
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> Technology Stack
-
-<div align="center">
-
-### 🐍 **Python & AI/ML**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="Python & AI/ML"/>
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-</p>
-
-### 📊 **Data Visualization & Analysis**
-<p>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-</p>
-
-### 🗄️ **Databases & Big Data**
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" alt="Databases"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" alt="Apache Spark"/>
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black" alt="Hadoop"/>
-</p>
-
-### ☁️ **Cloud & MLOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github" alt="Cloud & DevOps"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
-</p>
-
-### 💻 **Web Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,django,html,css,js" alt="Web Development"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Gradio-FF9900?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"/>
-</p>
-
-### 🛠️ **Development Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm" alt="IDEs"/>
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=black" alt="Google Colab"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ravneetkour&theme=radical&hide_border=true&background=0d1117&stroke=22d3ee&ring=22d3ee&fire=0891b2&currStreakLabel=22d3ee" alt="GitHub Streak"/>
 </p>
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Current Focus & Goals
+## 📬 Let's Connect
+
+I am actively open to discussing **Machine Learning Engineering roles**, **AI consulting**, **technical mentorship**, and **collaborative open-source projects**.
+
+| Channel | Link |
+| :--- | :--- |
+| 🌐 **Live Portfolio** | [ravneetkour.github.io](https://ravneetkour.github.io/) |
+| 💼 **LinkedIn** | [linkedin.com/in/ravneet-kaur-nagi](https://www.linkedin.com/in/ravneet-kaur-nagi) |
+| 🤗 **Hugging Face** | [huggingface.co/missravneetkaur](https://huggingface.co/missravneetkaur) |
+| 🐙 **GitHub** | [github.com/ravneetkour](https://github.com/ravneetkour) |
+| 📧 **Direct Email** | [ravneetkaur62429@gmail.com](mailto:ravneetkaur62429@gmail.com) |
+| 📄 **Curriculum Vitae** | [View Official Resume](https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing) |
+| 📍 **Location** | Chandigarh, India 🇮🇳 |
 
 <div align="center">
-
-<table>
-<tr>
-<th>🔭 Currently Working On</th>
-<th>🌱 Currently Learning</th>
-<th>💯 Open to Collaborate On</th>
-</tr>
-<tr>
-<td>
-
-• Machine learning projects  
-• Data analysis & visualization  
-• AI model development  
-• Python automation tools  
-
-</td>
-<td>
-
-• Deep Learning frameworks  
-• MLOps & model deployment  
-• Advanced NLP techniques  
-• Computer vision applications  
-
-</td>
-<td>
-
-• AI/ML research projects  
-• Data science challenges  
-• Open source ML libraries  
-• Predictive modeling solutions  
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<div align="center">
-
-**💬 Ask me about**: `Python Programming` • `AI/ML` • `Data Science` • `Web Development` • `Problem Solving` • `Tech Career`
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="40"> Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 [Portfolio Website](https://ravneetkour.github.io/)
-**Personal portfolio showcase**
-
-[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=ravneetkour&repo=ravneetkour.github.io&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF6B9D&text_color=c9d1d9&icon_color=C44569)](https://github.com/ravneetkour/ravneetkour.github.io)
-
-**Tech Stack**: `HTML5` `CSS3` `JavaScript` `Responsive Design`
-
-✨ Modern and interactive design  
-🎯 Showcase of projects and skills  
-🚀 Fast loading and mobile-friendly
-
-</td>
-<td width="50%">
-
-### 💻 [Task Management App](https://github.com/ravneetkour/task-manager)
-**Full-stack productivity application**
-
-[![Task Manager](https://github-readme-stats.vercel.app/api/pin/?username=ravneetkour&repo=task-manager&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF6B9D&text_color=c9d1d9&icon_color=C44569)](https://github.com/ravneetkour/task-manager)
-
-**Tech Stack**: `MERN Stack` `Express.js` `MongoDB` `Material-UI`
-
-📝 Complete CRUD operations  
-⚡ Real-time updates  
-🔐 Secure user authentication
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> GitHub Achievements
-
-<div align="center">
-
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=ravneetkour&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15&title=Stars,Commits,Repositories,PullRequest" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> Let's Connect & Collaborate
-
-<div align="center">
-
-### 🌐 **Find Me Online**
-
-<table>
-<tr>
-<td align="center">
-
-**🔗 Professional**
-
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white&labelColor=000000)](https://ravneetkour.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://www.linkedin.com/in/ravneet-kaur-nagi)
-[![Resume](https://img.shields.io/badge/📄%20Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white&labelColor=4285F4)](https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing)
-
-</td>
-<td align="center">
-
-**💻 Development**
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=100000)](https://github.com/ravneetkour)
-[![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white&labelColor=000000)](https://codepen.io/ravneetkour)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white&labelColor=FE7A16)](https://stackoverflow.com/users/ravneetkour)
-
-</td>
-<td align="center">
-
-**📱 Social**
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2)](https://x.com/Ravneetkaurnagi)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)](https://instagram.com/rvneet_kour_)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white&labelColor=0A0A0A)](https://dev.to/ravneetkour)
-
-</td>
-</tr>
-</table>
-
-### 💖 **Support My Work**
-
-[![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black&labelColor=FFDD00)](https://buymeacoffee.com/ravneetkour)
-[![GitHub Sponsors](https://img.shields.io/badge/💖%20GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white&labelColor=EA4AAA)](https://github.com/sponsors/ravneetkour)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="35"> Let's Build Something Amazing!
-
-<div align="center">
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=600&lines=🚀+Always+Open+to+New+Opportunities;💡+Ready+to+Collaborate+and+Learn;🔧+Let's+Connect+and+Create!)
-
-### 📧 **Get In Touch**
-
-**Email**: [ravneetkaur62429@gmail.com](mailto:ravneetkaur62429@gmail.com)  
-**Location**: India 🇮🇳
-
-<table align="center">
-<tr>
-<td align="center">
-
-**🎯 Interests**
-
-🤖 **AI/ML**: Passionate about intelligent algorithms  
-📊 **Data Science**: Love extracting insights from data  
-🐍 **Python**: Always exploring new libraries & frameworks  
-🧠 **Research**: Staying updated with latest ML trends  
-
-</td>
-<td align="center">
-
-**💼 Professional Goals**
-
-🧠 **Innovation**: Developing cutting-edge AI solutions  
-🌐 **Impact**: Creating models that solve real problems  
-📈 **Expertise**: Mastering advanced ML techniques  
-🔗 **Collaboration**: Working with data science community  
-
-</td>
-</tr>
-</table>
-
----
-
-*"Data is the new oil, but machine learning is the engine that transforms it into intelligence!"* ✨
-
-<div align="center">
-
-**⭐ Enjoyed browsing my profile? Consider starring my repositories!**  
-**🤝 Open to collaborations, freelance projects, and exciting opportunities**
-
-<!-- Snake Animation -->
-<!-- <picture> -->
-<!--   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravneetkour/ravneetkour/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ravneetkour/ravneetkour/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ravneetkour/ravneetkour/output/github-contribution-grid-snake.svg"> -->
-<!-- </picture> -->
-
-</div>
-
-<!-- Footer -->
-<div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&background=0D111700&center=true&vCenter=true&width=800&lines=Thanks%20for%20visiting%21%20%E2%AD%90%20Star%20my%20repos%20if%20you%20like%20them%3BConnect%20with%20me%20on%20LinkedIn%20and%20let%27s%20collaborate%21"
-    alt="Thanks for visiting — Typing SVG"
-  />
-</div>
-
-<!-- Footer -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF6B9D,100:C44569&height=120&section=footer)
-
+  <sub>Designed & Developed with precision by <strong>Ravneet Kaur</strong> • Powered by GitHub Pages</sub>
 </div>
