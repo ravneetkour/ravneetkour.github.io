@@ -157,6 +157,20 @@ Alternatively, open `index.html` using the **VS Code Live Server** extension.
 
 ---
 
+## 🚀 Upcoming Roadmap & Future Features
+
+The following enhancements are planned for upcoming releases to further elevate accessibility, developer experience, and recruiter utility:
+
+| Feature | Category | Description | Status |
+| :--- | :--- | :--- | :--- |
+| **🖨️ Recruiter-Ready Print / PDF Mode** | Recruiter UX | Clean `@media print` stylesheet optimizing the portfolio into a 1-page executive printable CV when printing or saving as PDF via `Ctrl+P` / `Cmd+P`. | 📋 Planned |
+| **📋 One-Click Code Snippet Copy** | Developer UX | Add an interactive "Copy Code" button to the ML Pipeline, Data Transform, and API workbench tabs with instant checkmark feedback. | 📋 Planned |
+| **📱 Progressive Web App (PWA)** | Mobile & App | Integration of `site.webmanifest` and Apple Touch icons to support standalone "Add to Home Screen" installation on iOS and Android devices. | 📋 Planned |
+| **🌐 Dynamic Timezone & Remote Badge** | Availability | Live status indicator in the Hero/Contact section displaying current local time (IST / UTC+5:30) and remote work availability for global recruiters. | 📋 Planned |
+| **⌨️ WCAG AAA Focus Navigation** | Accessibility | Keyboard shortcut enhancements (e.g., `Esc` key to dismiss mobile drawer) and ultra high-contrast focus rings for screen readers and power users. | 📋 Planned |
+
+---
+
 ## 📈 GitHub Statistics & Activity
 
 <div align="center">
