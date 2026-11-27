@@ -1847,41 +1847,102 @@
     #copyToast svg { width: 16px; height: 16px; color: var(--green); }
 
     /* Mobile Navigation Drawer */
+    /* Mobile Navigation Drawer */
     .mobile-drawer {
       position: fixed;
       inset: 0 0 0 auto;
-      width: min(320px, 85vw);
-      background: var(--surface);
-      border-left: 1px solid var(--border);
-      z-index: 150;
-      padding: 5.5rem 1.5rem 2rem;
+      width: min(340px, 86vw);
+      height: 100%;
+      background: color-mix(in srgb, var(--surface) 96%, transparent);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-left: 1px solid var(--border-strong);
+      z-index: 250;
+      padding: 1.2rem 1.4rem calc(1.5rem + env(safe-area-inset-bottom, 0px));
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
+      gap: 1rem;
       transform: translateX(100%);
       transition: transform var(--t-slow);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
     .mobile-drawer.open {
       transform: translateX(0);
       box-shadow: var(--shadow-lg);
     }
-    .mobile-drawer a {
-      padding: 0.75rem 1rem;
+    .drawer-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .drawer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .drawer-brand span {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--heading);
+    }
+    .drawer-close {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--heading);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    .drawer-close:hover {
+      background: var(--surface);
+      color: var(--cyan);
+    }
+    .drawer-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      flex: 1;
+    }
+    .drawer-nav a {
+      padding: 0.8rem 1rem;
       border-radius: var(--radius-sm);
       font-weight: 500;
+      font-size: 0.98rem;
       color: var(--text);
-      transition: background var(--t-fast);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all var(--t-fast);
+      min-height: 46px;
     }
-    .mobile-drawer a:hover {
+    .drawer-nav a:hover, .drawer-nav a.active {
       background: var(--surface-elevated);
       color: var(--cyan);
+    }
+    .drawer-nav a svg { width: 16px; height: 16px; color: var(--text-faint); transition: transform var(--t-fast); }
+    .drawer-nav a:hover svg { transform: translateX(3px); color: var(--cyan); }
+    .drawer-footer {
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
     }
     .drawer-scrim {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.6);
+      background: rgba(0, 0, 0, 0.65);
       backdrop-filter: blur(4px);
-      z-index: 140;
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 240;
       opacity: 0;
       pointer-events: none;
       transition: opacity var(--t);
@@ -1905,21 +1966,61 @@
     .reveal[data-delay="2"] { transition-delay: 0.2s; }
     .reveal[data-delay="3"] { transition-delay: 0.3s; }
 
+    /* Floating Back-To-Top Pill */
+    .mobile-float-top {
+      position: fixed;
+      bottom: max(1.5rem, env(safe-area-inset-bottom, 1.5rem));
+      right: 1.2rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--cyan);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      place-items: center;
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all var(--t);
+    }
+    .mobile-float-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .mobile-float-top:hover {
+      background: var(--surface-elevated);
+      border-color: var(--cyan);
+    }
+    .mobile-float-top svg { width: 18px; height: 18px; }
+
     /* SVG Styling */
     .axis text { fill: var(--text-faint); font-size: 10px; font-family: var(--font-mono); }
     .axis line, .axis path { stroke: var(--border); }
     .chart-gridline { stroke: var(--grid-line); stroke-width: 1; }
 
+    /* Horizontal scrollable touch bars */
+    .skills-filter-bar,
+    .project-filter-tabs,
+    .workbench-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
     /* ============================================================
-       RESPONSIVE BREAKPOINTS
+       RESPONSIVE BREAKPOINTS (EXTREME MOBILE-FRIENDLINESS)
        ============================================================ */
     @media (max-width: 1024px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .hero-visual { max-width: 540px; margin-inline: auto; width: 100%; }
-      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
-      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .hero-grid { grid-template-columns: 1fr; gap: 2.8rem; }
+      .hero-visual { max-width: 520px; margin-inline: auto; width: 100%; }
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .dash-charts-grid { grid-template-columns: 1fr; }
-      .dash-kpis-grid { grid-template-columns: repeat(2, 1fr); }
+      .dash-kpis-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .credentials-grid { grid-template-columns: 1fr; }
       .contact-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
@@ -1927,20 +2028,108 @@
     }
 
     @media (max-width: 768px) {
+      :root { --header-h: 68px; }
+      .section { padding-block: clamp(3rem, 7vw, 4.5rem); }
+      .container { padding-inline: 1.15rem; }
+      .hero { padding-top: calc(var(--header-h) + 1.2rem); }
+      .hero h1 { font-size: clamp(2.1rem, 7.5vw, 3.1rem); }
+      .hero-lead { font-size: 1.02rem; }
+      .hero-cta { flex-direction: column; width: 100%; gap: 0.75rem; }
+      .hero-cta .btn { width: 100%; min-height: 48px; }
+
+      /* Touch horizontal scrollable filters */
+      .skills-filter-bar,
+      .project-filter-tabs,
+      .workbench-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.6rem;
+      }
+      .skills-filter-bar::-webkit-scrollbar,
+      .project-filter-tabs::-webkit-scrollbar,
+      .workbench-tabs::-webkit-scrollbar {
+        display: none;
+      }
+      .filter-btn, .project-tab-btn, .code-tab-btn {
+        flex-shrink: 0;
+        white-space: nowrap;
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+      }
+
       .projects-grid { grid-template-columns: 1fr; }
       .skills-grid { grid-template-columns: 1fr; }
-      .about-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
       .about-highlights-list { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
       .form-row { grid-template-columns: 1fr; }
       .nav-actions .btn-primary { display: none; }
+
+      .dash-kpis-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dash-controls-bar { flex-direction: column; align-items: stretch; gap: 0.9rem; }
+      .control-field { width: 100%; justify-content: space-between; }
+      .control-field select { min-width: 140px; min-height: 42px; }
+
+      .timeline-wrap { padding-left: 1.6rem; margin-left: 0.2rem; }
+      .timeline-header { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+
+      /* Prevent mobile Safari automatic zoom on inputs */
+      .form-group input, .form-group textarea {
+        font-size: 16px !important;
+        min-height: 48px;
+      }
+      .form-group textarea { min-height: 120px; }
+
+      .workbench-header { flex-direction: column; align-items: stretch; gap: 0.8rem; }
+      .copy-code-btn { width: 100%; justify-content: center; min-height: 44px; }
+      .workbench-body { padding: 1rem; font-size: 0.8rem; }
+      pre code { word-break: normal; white-space: pre; }
     }
 
     @media (max-width: 480px) {
+      .brand-title { display: none; }
+      .brand-mark { width: 36px; height: 36px; }
+      .brand-name { font-size: 0.98rem; }
+
+      /* 2-column compact metric cards on phones */
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+      .metric-card { padding: 1.1rem 0.95rem; }
+      .metric-num { font-size: 1.85rem; }
+      .metric-label { font-size: 0.85rem; }
+      .metric-desc { display: none; }
+
+      .hero-credentials { gap: 0.45rem; }
+      .cred-tag { font-size: 0.75rem; padding: 0.35rem 0.65rem; }
+
+      .card-body { padding: 1rem; }
+      .status-item .status-val { font-size: 0.95rem; }
+
+      .dash-kpi { padding: 0.95rem 1rem; }
+      .dash-kpi .kpi-val { font-size: 1.35rem; }
+      .chart-box { padding: 1rem; }
+
+      .contact-card-link { padding: 0.95rem 1.1rem; }
+      .contact-icon-box { width: 42px; height: 42px; }
+      .contact-card-info .val { font-size: 0.86rem; }
+
+      .faq-question { font-size: 0.95rem; padding: 1.1rem 1.2rem; }
+      .faq-answer-content { padding: 0 1.2rem 1.2rem; font-size: 0.88rem; }
+
+      .project-body { padding: 1.2rem 1.1rem; }
+      .case-study-content { padding: 1.2rem 1.1rem; font-size: 0.88rem; }
+    }
+
+    @media (max-width: 360px) {
       .metrics-grid { grid-template-columns: 1fr; }
+      .metric-desc { display: block; font-size: 0.8rem; }
       .dash-kpis-grid { grid-template-columns: 1fr; }
-      .dash-controls-bar { flex-direction: column; align-items: stretch; }
-      .control-field { width: 100%; justify-content: space-between; }
+      .hero h1 { font-size: 1.95rem; }
+      .section-title { font-size: 1.65rem; }
     }
 
     /* ============================================================
@@ -2083,18 +2272,38 @@
 
   <!-- Mobile Drawer & Scrim -->
   <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#explore">Explore Data (Dashboard)</a>
-    <a href="#projects">Featured Projects</a>
-    <a href="#workbench">Code Workbench</a>
-    <a href="#experience">Experience</a>
-    <a href="#credentials">Credentials &amp; Education</a>
-    <a href="#faq">Frequently Asked Questions (FAQ)</a>
-    <a href="#contact">Contact</a>
-    <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 1rem;">
-      View Resume (Google Doc)
-    </a>
+    <div class="drawer-topbar">
+      <div class="drawer-brand">
+        <span class="brand-mark" aria-hidden="true" style="width:34px;height:34px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </span>
+        <span>Navigation</span>
+      </div>
+      <button class="drawer-close" id="drawerCloseBtn" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="#about"><span>About Background</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#skills"><span>Technical Skills</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#explore"><span>Live BI Dashboard</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#projects"><span>Case Studies</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#workbench"><span>Code Workbench</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#experience"><span>Experience Timeline</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#credentials"><span>Credentials &amp; Honors</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#faq"><span>FAQ</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+      <a href="#contact"><span>Get in Touch</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+    </nav>
+
+    <div class="drawer-footer">
+      <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%; min-height: 44px;">
+        Resume (Google Doc)
+      </a>
+      <a href="#contact" class="btn btn-primary" style="width: 100%; min-height: 44px;">
+        Let's Connect
+      </a>
+    </div>
   </aside>
   <div class="drawer-scrim" id="drawerScrim"></div>
 
@@ -3368,6 +3577,11 @@ MoM_Volume_Growth =
     </div>
   </footer>
 
+  <!-- Floating Mobile Back To Top Button -->
+  <button id="mobileBackToTop" class="mobile-float-top" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
   <!-- ============================ JAVASCRIPT ============================ -->
   <script>
     (function () {
@@ -3401,6 +3615,7 @@ MoM_Volume_Growth =
       var navToggle = document.getElementById("navToggle");
       var mobileDrawer = document.getElementById("mobileDrawer");
       var drawerScrim = document.getElementById("drawerScrim");
+      var drawerCloseBtn = document.getElementById("drawerCloseBtn");
 
       function openDrawer() {
         if (!mobileDrawer) return;
@@ -3423,6 +3638,7 @@ MoM_Volume_Growth =
       if (navToggle) navToggle.addEventListener("click", function () {
         mobileDrawer.classList.contains("open") ? closeDrawer() : openDrawer();
       });
+      if (drawerCloseBtn) drawerCloseBtn.addEventListener("click", closeDrawer);
       if (drawerScrim) drawerScrim.addEventListener("click", closeDrawer);
       if (mobileDrawer) {
         mobileDrawer.querySelectorAll("a").forEach(function (a) {
@@ -3435,11 +3651,18 @@ MoM_Volume_Growth =
         }
       });
 
-      // 3. Scroll Progress & Header Glass
+      // 3. Scroll Progress & Floating Back To Top
       var header = document.getElementById("topNav");
       var progressBar = document.getElementById("scrollProgress");
+      var floatTopBtn = document.getElementById("mobileBackToTop");
       var navLinks = document.querySelectorAll(".nav-links a");
       var sections = document.querySelectorAll("section[id]");
+
+      if (floatTopBtn) {
+        floatTopBtn.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
 
       function handleScroll() {
         var scrollY = window.scrollY || window.pageYOffset;
@@ -3448,6 +3671,7 @@ MoM_Volume_Growth =
 
         if (progressBar) progressBar.style.width = progress + "%";
         if (header) header.classList.toggle("scrolled", scrollY > 20);
+        if (floatTopBtn) floatTopBtn.classList.toggle("visible", scrollY > 380);
 
         // Scrollspy
         var currentSection = "";
@@ -3818,21 +4042,33 @@ MoM_Volume_Growth =
       }
 
       function bindTooltip(hitArea, tipElem, wrapElem, textCallback) {
-        function move(e) {
+        var dismissTimer = null;
+        function show() {
+          if (dismissTimer) clearTimeout(dismissTimer);
           tipElem.innerHTML = textCallback();
           tipElem.style.opacity = "1";
           var wrapRect = wrapElem.getBoundingClientRect();
           var hitRect = hitArea.getBoundingClientRect();
           var left = hitRect.left - wrapRect.left + hitRect.width / 2;
           var top = hitRect.top - wrapRect.top;
+          // Keep tooltip within wrapper bounds on narrow mobile screens
+          if (wrapRect.width > 0) {
+            left = Math.max(50, Math.min(left, wrapRect.width - 50));
+          }
           tipElem.style.left = left + "px";
           tipElem.style.top = top + "px";
         }
-        hitArea.addEventListener("mouseenter", move);
-        hitArea.addEventListener("mousemove", move);
-        hitArea.addEventListener("mouseleave", function () {
+        function hide() {
           tipElem.style.opacity = "0";
-        });
+        }
+        hitArea.addEventListener("mouseenter", show);
+        hitArea.addEventListener("mousemove", show);
+        hitArea.addEventListener("mouseleave", hide);
+        hitArea.addEventListener("touchstart", function (e) {
+          show();
+          if (dismissTimer) clearTimeout(dismissTimer);
+          dismissTimer = setTimeout(hide, 2600);
+        }, { passive: true });
       }
 
       // Draw Time Series
