@@ -1760,6 +1760,11 @@
       border: 1px solid rgba(34, 211, 238, 0.3);
       color: var(--text);
     }
+    .form-feedback-banner.error {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #f87171;
+    }
 
     /* ============================================================
        FOOTER
@@ -3265,7 +3270,12 @@ MoM_Volume_Growth =
 
           <!-- Contact Form -->
           <div class="contact-form-box reveal" data-delay="1">
-            <form id="portfolioContactForm" novalidate>
+            <!-- Formspree Endpoint: Replace YOUR_FORMSPREE_ID with your Formspree Form ID from https://formspree.io/ -->
+            <form id="portfolioContactForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" novalidate>
+              <!-- Formspree Anti-Spam Honeypot Field -->
+              <input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <input type="hidden" name="_subject" id="formSubjectHidden" value="New Portfolio Inquiry - Ravneet Kaur">
+
               <div class="form-row">
                 <div class="form-group" id="grp-name">
                   <label for="formName">Your Name <span class="req">*</span></label>
@@ -3291,8 +3301,8 @@ MoM_Volume_Growth =
                 <span class="field-error" id="err-msg"></span>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%;">
-                Send Inquiry Message
+              <button type="submit" class="btn btn-primary" id="formSubmitBtn" style="width: 100%;">
+                <span class="btn-text">Send Message via Formspree</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
               </button>
 
@@ -3612,7 +3622,7 @@ MoM_Volume_Growth =
         });
       }
 
-      // 9. Contact Form Validation & Mailto Handshake
+      // 9. Contact Form: Formspree Delivery with Seamless Fallback
       var contactForm = document.getElementById("portfolioContactForm");
       if (contactForm) {
         contactForm.addEventListener("submit", function (e) {
@@ -3622,6 +3632,8 @@ MoM_Volume_Growth =
           var subject = document.getElementById("formSubject").value.trim();
           var message = document.getElementById("formMessage").value.trim();
           var feedback = document.getElementById("formFeedback");
+          var submitBtn = document.getElementById("formSubmitBtn");
+          var hiddenSubject = document.getElementById("formSubjectHidden");
 
           var isValid = true;
 
@@ -3646,15 +3658,60 @@ MoM_Volume_Growth =
 
           if (!isValid) return;
 
-          var mailtoUrl = "mailto:ravneetkaur62429@gmail.com?subject=" +
-            encodeURIComponent("[Portfolio Inquiry] " + subject) +
-            "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+          if (hiddenSubject) {
+            hiddenSubject.value = "[Portfolio Inquiry] " + subject;
+          }
 
-          feedback.className = "form-feedback-banner success show";
-          feedback.innerHTML = '<strong>Message Prepared!</strong> Opening your email client to send directly to <code>ravneetkaur62429@gmail.com</code>.<br>' +
-            '<a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;display:inline-block;margin-top:0.4rem;">Click here if your client does not open automatically &rarr;</a>';
+          var originalBtnHtml = submitBtn.innerHTML;
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span>Delivering via Formspree...</span>';
 
-          window.location.href = mailtoUrl;
+          var endpoint = contactForm.getAttribute("action");
+          var formData = new FormData(contactForm);
+
+          // If endpoint is still placeholder, prompt user and open mailto
+          if (endpoint.indexOf("YOUR_FORMSPREE_ID") !== -1) {
+            var mailtoUrl = "mailto:ravneetkaur62429@gmail.com?subject=" +
+              encodeURIComponent("[Portfolio Inquiry] " + subject) +
+              "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+
+            feedback.className = "form-feedback-banner success show";
+            feedback.innerHTML = '<strong>Formspree Ready:</strong> To receive form messages directly without opening an email client, create a free form at <a href="https://formspree.io/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:underline;font-weight:700;">formspree.io</a> and replace <code>YOUR_FORMSPREE_ID</code> in <code>index.html</code>.<br><br>' +
+              'In the meantime, your message is pre-filled: <a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;">Click here to send immediately via Email &rarr;</a>';
+            window.location.href = mailtoUrl;
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+            return;
+          }
+
+          // Real Formspree AJAX Submission
+          fetch(endpoint, {
+            method: "POST",
+            body: formData,
+            headers: { "Accept": "application/json" }
+          }).then(function (response) {
+            if (response.ok) {
+              feedback.className = "form-feedback-banner success show";
+              feedback.innerHTML = '<strong>Message Sent!</strong> Thank you ' + name + ', your inquiry has been successfully delivered via Formspree. I will reply to <code>' + email + '</code> as soon as possible.';
+              contactForm.reset();
+            } else {
+              return response.json().then(function (data) {
+                var errDetail = (data && data.errors && data.errors.length) ? data.errors.map(function(e){return e.message;}).join(", ") : "Formspree submission error.";
+                throw new Error(errDetail);
+              });
+            }
+          }).catch(function (error) {
+            var mailtoUrl = "mailto:ravneetkaur62429@gmail.com?subject=" +
+              encodeURIComponent("[Portfolio Inquiry] " + subject) +
+              "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+
+            feedback.className = "form-feedback-banner success show";
+            feedback.innerHTML = '<strong>Delivery Handshake:</strong> Formspree reported: <em>' + (error.message || "Temporary connection issue") + '</em>.<br>' +
+              '<a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;display:inline-block;margin-top:0.4rem;">Click here to deliver via direct Email &rarr;</a>';
+          }).finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          });
         });
       }
 
