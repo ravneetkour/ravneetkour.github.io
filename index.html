@@ -1,180 +1,3763 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ravneet Kaur | Python Developer & AI/ML Specialist</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravneet Kaur | Data Analyst &amp; AI/ML Specialist | Python, SQL &amp; Power BI</title>
+  <meta name="description" content="Portfolio of Ravneet Kaur — Data Analyst & AI/ML Specialist specializing in Python, SQL, Power BI, Exploratory Data Analysis, and Statistical Modeling. Explore case studies, interactive dashboards, and credentials.">
+  <meta name="author" content="Ravneet Kaur">
+  <meta name="theme-color" content="#070b15">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ravneet Kaur | Data Analyst & AI/ML Specialist">
+  <meta property="og:description" content="Turning complex data into actionable intelligence. Specializing in Python, SQL, Power BI, statistical modeling, and interactive data visualization.">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Ravneet Kaur — Data Analyst Portfolio">
+  <meta property="og:url" content="https://ravneetkour.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ravneet Kaur | Data Analyst & AI/ML Specialist">
+  <meta name="twitter:description" content="Python, SQL, Power BI & Data Visualization — turning complex datasets into strategic decisions.">
+  <link rel="canonical" href="https://ravneetkour.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070b15'/%3E%3Cpath d='M14 44 L26 28 L36 36 L52 16' fill='none' stroke='%2322d3ee' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='16' r='4.5' fill='%238b5cf6'/%3E%3Ccircle cx='26' cy='28' r='4' fill='%233b82f6'/%3E%3C/svg%3E">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome Icons -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Structured Data (Schema.org Person & Website) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravneet Kaur",
+    "jobTitle": "Data Analyst & AI/ML Specialist",
+    "email": "ravneetkaur62429@gmail.com",
+    "url": "https://ravneetkour.github.io/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chandigarh",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/ravneetkour",
+      "https://linkedin.com/in/ravneet-kaur-nagi",
+      "https://linkedin.com/in/ravneet-kaur-7319b2226",
+      "https://huggingface.co/missravneetkaur",
+      "https://x.com/Ravneetkaurnagi"
+    ],
+    "knowsAbout": [
+      "Data Analytics",
+      "Python",
+      "SQL",
+      "Power BI",
+      "Exploratory Data Analysis",
+      "Statistical Analysis",
+      "Machine Learning",
+      "Data Visualization",
+      "Pandas",
+      "Data Cleaning",
+      "AI/ML Training"
+    ]
+  }
+  </script>
 
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    /* ============================================================
+       DESIGN TOKENS & SYSTEM
+       ============================================================ */
+    :root {
+      --font-display: "Sora", system-ui, -apple-system, sans-serif;
+      --font-body: "Inter", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+      --radius-sm: 8px;
+      --radius: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+
+      --max-w: 1200px;
+      --header-h: 74px;
+
+      --t-fast: 150ms ease;
+      --t: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+      --t-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Dark Theme (Default) */
+    :root, [data-theme="dark"] {
+      --bg: #070b15;
+      --bg-alt: #0a101f;
+      --surface: #0f1628;
+      --surface-hover: #151f38;
+      --surface-elevated: #18233e;
+      --border: rgba(148, 163, 184, 0.12);
+      --border-strong: rgba(148, 163, 184, 0.24);
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --text-faint: #64748b;
+      --heading: #ffffff;
+      
+      --cyan: #22d3ee;
+      --cyan-soft: rgba(34, 211, 238, 0.12);
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.12);
+      --violet: #8b5cf6;
+      --violet-soft: rgba(139, 92, 246, 0.12);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.12);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+
+      --gradient-brand: linear-gradient(135deg, #22d3ee 0%, #3b82f6 50%, #8b5cf6 100%);
+      --gradient-hero-glow: radial-gradient(circle at 50% 20%, rgba(34, 211, 238, 0.15) 0%, rgba(139, 92, 246, 0.08) 45%, transparent 75%);
+      --grid-line: rgba(148, 163, 184, 0.05);
+
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 12px 32px -8px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 24px 60px -15px rgba(0, 0, 0, 0.65);
+      --glow-cyan: 0 0 25px rgba(34, 211, 238, 0.3);
+    }
+
+    /* Light Theme */
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-alt: #f1f5f9;
+      --surface: #ffffff;
+      --surface-hover: #f8fafc;
+      --surface-elevated: #f1f5f9;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text: #334155;
+      --text-muted: #64748b;
+      --text-faint: #94a3b8;
+      --heading: #0f172a;
+
+      --cyan: #0284c7;
+      --cyan-soft: rgba(2, 132, 199, 0.1);
+      --blue: #2563eb;
+      --blue-soft: rgba(37, 99, 235, 0.1);
+      --violet: #7c3aed;
+      --violet-soft: rgba(124, 58, 237, 0.1);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.1);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.1);
+
+      --gradient-brand: linear-gradient(135deg, #0284c7 0%, #2563eb 50%, #7c3aed 100%);
+      --gradient-hero-glow: radial-gradient(circle at 50% 20%, rgba(2, 132, 199, 0.12) 0%, rgba(124, 58, 237, 0.06) 45%, transparent 75%);
+      --grid-line: rgba(15, 23, 42, 0.04);
+
+      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px -6px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 48px -12px rgba(15, 23, 42, 0.12);
+      --glow-cyan: 0 0 25px rgba(2, 132, 199, 0.18);
+    }
+
+    /* ============================================================
+       RESET & BASE STYLES
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      scroll-padding-top: calc(var(--header-h) + 1.5rem);
+    }
     body {
-      font-family: "Fira Code", monospace;
-      background: #0d1117;
-      color: #fff;
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 1.05rem;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Grid & Glow Backgrounds */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background: var(--gradient-hero-glow), var(--bg);
+      pointer-events: none;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(circle at 50% 25%, #000 10%, transparent 80%);
+      -webkit-mask-image: radial-gradient(circle at 50% 25%, #000 10%, transparent 80%);
+      pointer-events: none;
+    }
+
+    a { color: inherit; text-decoration: none; transition: color var(--t-fast); }
+    button { font: inherit; color: inherit; cursor: pointer; border: none; background: none; }
+    img, svg { display: block; max-width: 100%; }
+    ul { list-style: none; }
+    code, pre { font-family: var(--font-mono); }
+
+    :focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 3px;
+      border-radius: var(--radius-sm);
+    }
+    ::selection {
+      background: rgba(34, 211, 238, 0.25);
+      color: var(--heading);
+    }
+
+    /* Scroll progress bar */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: var(--gradient-brand);
+      width: 0%;
+      z-index: 999;
+      transition: width 50ms linear;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY & UTILITIES
+       ============================================================ */
+    h1, h2, h3, h4, h5 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--heading);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: clamp(1.2rem, 4vw, 2.2rem);
+    }
+    .section {
+      padding-block: clamp(4rem, 8vw, 6.5rem);
+      position: relative;
+    }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: clamp(2.2rem, 5vw, 3.5rem);
+    }
+    .section-head.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.9rem;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 20px;
+      height: 2px;
+      background: var(--gradient-brand);
+      border-radius: 2px;
+    }
+    .section-head.center .eyebrow { justify-content: center; }
+
+    .section-title {
+      font-size: clamp(2rem, 4.5vw, 2.9rem);
+      font-weight: 800;
+    }
+    .section-desc {
+      margin-top: 1rem;
+      font-size: 1.08rem;
+      color: var(--text-muted);
       line-height: 1.6;
     }
-    header {
-      text-align: center;
-      padding: 3rem 1rem;
-      background: linear-gradient(135deg, #ff6b9d, #c44569);
+
+    /* Badges & Chips */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-full);
+      font-size: 0.78rem;
+      font-family: var(--font-mono);
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
     }
-    header h1 { font-size: 2.5rem; }
-    header p { font-size: 1.2rem; margin-top: .5rem; }
-    nav {
-      display: flex;
+    .badge-pulse {
+      background: var(--green-soft);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: var(--green);
+    }
+    .badge-pulse .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+      animation: pulseGreen 2s infinite;
+    }
+    @keyframes pulseGreen {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.2); }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
       justify-content: center;
-      gap: 1.5rem;
-      padding: 1rem;
-      background: #111827;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
+      gap: 0.6rem;
+      padding: 0.82rem 1.6rem;
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all var(--t);
+      white-space: nowrap;
+      position: relative;
+      cursor: pointer;
     }
-    nav a {
-      color: #ff6b9d;
-      text-decoration: none;
+    .btn svg { width: 18px; height: 18px; transition: transform var(--t-fast); }
+    .btn-primary {
+      background: var(--gradient-brand);
+      color: #050b17;
+      font-weight: 700;
+      box-shadow: 0 8px 24px -6px rgba(34, 211, 238, 0.45);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px -6px rgba(34, 211, 238, 0.65);
+    }
+    .btn-primary:hover svg { transform: translateX(3px); }
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: var(--cyan);
+      color: var(--heading);
+      transform: translateY(-2px);
+    }
+    .btn-ghost {
+      padding: 0.55rem 1rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .btn-ghost:hover {
+      border-color: var(--cyan);
+      color: var(--heading);
+      background: var(--surface);
+    }
+
+    /* ============================================================
+       SITE HEADER & NAVIGATION
+       ============================================================ */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--header-h);
+      z-index: 100;
+      transition: all var(--t);
+      border-bottom: 1px solid transparent;
+    }
+    .site-header.scrolled {
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      border-bottom-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 1.5rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--surface-elevated), var(--surface));
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-sm);
+      color: var(--cyan);
+    }
+    .brand-mark svg { width: 22px; height: 22px; }
+    .brand-info { display: flex; flex-direction: column; }
+    .brand-name { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--heading); line-height: 1.2; }
+    .brand-title { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; color: var(--text-faint); text-transform: uppercase; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .nav-links a {
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-full);
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: all var(--t-fast);
+      position: relative;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--heading);
+      background: var(--surface);
+    }
+    .nav-links a.active {
+      color: var(--cyan);
       font-weight: 600;
     }
-    section {
-      padding: 4rem 2rem;
-      max-width: 1000px;
-      margin: auto;
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
     }
-    section h2 {
-      color: #ff6b9d;
-      font-size: 2rem;
-      margin-bottom: 1rem;
-      text-align: center;
-    }
-    .about img {
-      width: 220px;
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
-      margin: 1rem auto;
-      display: block;
-    }
-    .grid {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
+      place-items: center;
+      color: var(--text-muted);
+      transition: all var(--t-fast);
     }
-    .card {
-      background: #1f2937;
-      padding: 1.5rem;
+    .theme-toggle:hover {
+      color: var(--amber);
+      border-color: var(--amber);
+      transform: rotate(15deg);
+    }
+    .theme-toggle svg { width: 19px; height: 19px; }
+    .theme-toggle .sun-icon { display: none; }
+    [data-theme="light"] .theme-toggle .sun-icon { display: block; }
+    [data-theme="light"] .theme-toggle .moon-icon { display: none; }
+
+    .nav-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--heading);
+      place-items: center;
+    }
+    .nav-toggle svg { width: 22px; height: 22px; }
+
+    /* ============================================================
+       HERO SECTION
+       ============================================================ */
+    .hero {
+      padding-top: calc(var(--header-h) + clamp(2.5rem, 6vw, 4.5rem));
+      padding-bottom: clamp(3rem, 7vw, 5.5rem);
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .hero-eyebrow-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1.3rem;
+      flex-wrap: wrap;
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 6.2vw, 4.4rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+    }
+    .hero h1 .text-gradient {
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-lead {
+      margin-top: 1.4rem;
+      font-size: clamp(1.05rem, 2.2vw, 1.2rem);
+      color: var(--text-muted);
+      max-width: 56ch;
+      line-height: 1.7;
+    }
+    .hero-credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.6rem;
+    }
+    .cred-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-family: var(--font-mono);
+      color: var(--text);
+    }
+    .cred-tag svg { width: 15px; height: 15px; color: var(--cyan); }
+    .hero-cta {
+      margin-top: 2.2rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    /* Hero Interactive Terminal & Analytics Visual */
+    .hero-visual {
+      position: relative;
+    }
+    .hero-code-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      position: relative;
+    }
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.2rem;
+      background: var(--surface-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+    .card-dots {
+      display: flex;
+      gap: 6px;
+    }
+    .card-dots span {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+    .card-dots span:nth-child(1) { background: #ef4444; }
+    .card-dots span:nth-child(2) { background: #f59e0b; }
+    .card-dots span:nth-child(3) { background: #10b981; }
+    .card-title {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+    .card-body {
+      padding: 1.4rem;
+    }
+    .live-status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .status-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .status-label { font-size: 0.72rem; font-family: var(--font-mono); color: var(--text-faint); text-transform: uppercase; }
+    .status-val { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: var(--heading); }
+
+    /* Mini sparkline visualization in hero */
+    .spark-hero-wrap {
+      margin-top: 1rem;
+      background: var(--surface-elevated);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+      border: 1px solid var(--border);
+    }
+    .spark-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+    .spark-head strong { color: var(--cyan); }
+    .spark-svg { width: 100%; height: 80px; overflow: visible; }
+
+    /* ============================================================
+       IMPACT METRICS STRIP
+       ============================================================ */
+    .impact-section {
+      padding-block: 2rem clamp(3.5rem, 6vw, 5rem);
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(1rem, 2.5vw, 1.5rem);
+    }
+    .metric-card {
+      background: linear-gradient(165deg, var(--surface), var(--surface-elevated));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.4rem, 2.5vw, 1.8rem);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--t), border-color var(--t);
+    }
+    .metric-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+    .metric-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gradient-brand);
+      opacity: 0.7;
+    }
+    .metric-num {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 800;
+      color: var(--heading);
+      line-height: 1;
+      display: flex;
+      align-items: baseline;
+      gap: 0.1rem;
+    }
+    .metric-num .suffix { color: var(--cyan); font-size: 0.65em; }
+    .metric-label {
+      margin-top: 0.7rem;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--heading);
+    }
+    .metric-desc {
+      margin-top: 0.35rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ============================================================
+       ABOUT & ANALYTICS METHODOLOGY
+       ============================================================ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: start;
+    }
+    .about-copy p {
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+    .about-highlights-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+      margin-top: 1.8rem;
+    }
+    .about-highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .about-highlight-item svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--cyan);
+      margin-top: 0.2rem;
+    }
+
+    /* Workflow card */
+    .workflow-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.4rem, 3vw, 2rem);
+      box-shadow: var(--shadow-sm);
+    }
+    .workflow-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .workflow-card h3 svg { width: 20px; height: 20px; color: var(--cyan); }
+    .steps-timeline {
+      display: grid;
+      gap: 1.2rem;
+      position: relative;
+    }
+    .steps-timeline::before {
+      content: "";
+      position: absolute;
+      left: 17px;
+      top: 15px;
+      bottom: 25px;
+      width: 2px;
+      background: var(--border);
+    }
+    .step-item {
+      display: flex;
+      gap: 1.1rem;
+      position: relative;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--surface-elevated);
+      border: 1.5px solid var(--cyan);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--cyan);
+      flex-shrink: 0;
+      z-index: 1;
+    }
+    .step-content strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      color: var(--heading);
+      margin-bottom: 0.15rem;
+    }
+    .step-content p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ============================================================
+       SKILLS MATRIX
+       ============================================================ */
+    .skills-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      justify-content: flex-start;
+    }
+    .filter-btn {
+      padding: 0.45rem 1.1rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: all var(--t-fast);
+      cursor: pointer;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--cyan-soft);
+      border-color: var(--cyan);
+      color: var(--heading);
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(1rem, 2.5vw, 1.5rem);
+    }
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.4rem, 2.5vw, 1.8rem);
+      transition: transform var(--t), border-color var(--t);
+    }
+    .skill-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+    }
+    .skill-card-head {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1.2rem;
+    }
+    .skill-icon-box {
+      width: 44px;
+      height: 44px;
       border-radius: 12px;
-      transition: transform 0.2s;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--cyan);
+      flex-shrink: 0;
     }
-    .card:hover { transform: translateY(-5px); }
-    .card h3 { color: #c44569; margin-bottom: .5rem; }
-    .skills span {
-      display: inline-block;
-      background: #c44569;
-      color: #fff;
-      padding: .3rem .7rem;
-      margin: .3rem;
-      border-radius: 6px;
-      font-size: 0.9rem;
+    .skill-icon-box svg { width: 22px; height: 22px; }
+    .skill-card-head h3 { font-size: 1.1rem; }
+    .skill-card-head .cat-caption { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-faint); text-transform: uppercase; }
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
     }
-    footer {
-      background: #111827;
-      text-align: center;
-      padding: 2rem 1rem;
+    .skill-pill {
+      font-size: 0.84rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: var(--radius-sm);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      transition: all var(--t-fast);
     }
-    footer a {
-      color: #ff6b9d;
-      margin: 0 .5rem;
+    .skill-pill:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    .skill-pill.highlight {
+      border-color: rgba(34, 211, 238, 0.4);
+      background: var(--cyan-soft);
+      color: var(--cyan);
+      font-weight: 500;
+    }
+
+    /* ============================================================
+       INTERACTIVE LIVE DASHBOARD ("EXPLORE THE DATA")
+       ============================================================ */
+    .dashboard-panel {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-elevated) 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      margin-top: 1rem;
+    }
+    .dash-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.1rem 1.6rem;
+      background: color-mix(in srgb, var(--bg) 60%, var(--surface));
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .dash-heading-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .live-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+      animation: pulseGreen 2s infinite;
+    }
+    .dash-heading-wrap strong {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--heading);
+    }
+    .dash-demo-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-full);
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      color: var(--amber);
+      font-weight: 500;
+    }
+
+    /* Dashboard filters */
+    .dash-controls-bar {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1.1rem 1.6rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      flex-wrap: wrap;
+    }
+    .control-field {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .control-field label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-faint);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .control-field select {
+      font: inherit;
+      font-size: 0.88rem;
+      background: var(--surface-elevated);
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 1rem 0.45rem 0.75rem;
+      cursor: pointer;
+      transition: border-color var(--t-fast);
+    }
+    .control-field select:focus {
+      border-color: var(--cyan);
+      outline: none;
+    }
+
+    /* Dashboard KPIs */
+    .dash-kpis-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .dash-kpi {
+      background: var(--surface);
+      padding: 1.2rem 1.6rem;
+      transition: background var(--t-fast);
+    }
+    .dash-kpi .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+    }
+    .dash-kpi .kpi-val {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--heading);
+      margin-top: 0.35rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+    .dash-kpi .kpi-delta {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .kpi-delta.up { color: var(--green); }
+    .kpi-delta.down { color: var(--amber); }
+
+    /* Dashboard Charts */
+    .dash-charts-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 1px;
+      background: var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .chart-box {
+      background: var(--surface);
+      padding: 1.4rem 1.6rem;
+      position: relative;
+    }
+    .chart-box-title {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+    .chart-box-desc {
+      font-size: 0.82rem;
+      color: var(--text-faint);
+      margin-bottom: 1.1rem;
+    }
+    .chart-stage {
+      position: relative;
+      width: 100%;
+    }
+    .chart-stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    /* Distribution row */
+    .dash-bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      background: var(--surface);
+      padding: 1.4rem 1.6rem;
+    }
+
+    /* Chart tooltips */
+    .chart-tooltip {
+      position: absolute;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0;
+      transition: opacity var(--t-fast);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 0.8rem;
+      font-size: 0.8rem;
+      color: var(--text);
+      box-shadow: var(--shadow-md);
+      transform: translate(-50%, -120%);
+      white-space: nowrap;
+    }
+    .chart-tooltip strong { color: var(--cyan); }
+
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-top: 0.9rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 0.45rem; }
+    .legend-color { width: 10px; height: 10px; border-radius: 2px; }
+
+    /* ============================================================
+       FEATURED PROJECTS & CASE STUDIES
+       ============================================================ */
+    .project-filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.2rem;
+    }
+    .project-tab-btn {
+      padding: 0.55rem 1.2rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    .project-tab-btn:hover, .project-tab-btn.active {
+      background: var(--surface-elevated);
+      border-color: var(--cyan);
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(1.2rem, 3vw, 2rem);
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all var(--t);
+      position: relative;
+    }
+    .project-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+    .project-banner {
+      aspect-ratio: 16/8.5;
+      background: linear-gradient(135deg, var(--surface-elevated), var(--bg-alt));
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+    .project-banner-svg {
+      width: 75%;
+      height: auto;
+      max-height: 140px;
+    }
+    .project-tag-pill {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: var(--radius-full);
+      background: color-mix(in srgb, var(--bg) 75%, transparent);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      color: var(--cyan);
+    }
+    .project-body {
+      padding: clamp(1.4rem, 2.5vw, 1.8rem);
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .project-body h3 {
       font-size: 1.3rem;
+      line-height: 1.25;
+      margin-bottom: 0.6rem;
+    }
+    .project-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      flex: 1;
+    }
+    .project-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 1.2rem;
+      margin-bottom: 1.4rem;
+    }
+    .stack-chip {
+      font-size: 0.75rem;
+      font-family: var(--font-mono);
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    .project-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .toggle-case-study {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--cyan);
+      cursor: pointer;
+      transition: gap var(--t-fast);
+    }
+    .toggle-case-study:hover { gap: 0.65rem; }
+    .toggle-case-study svg { width: 16px; height: 16px; }
+
+    /* Expandable Case Study Deep Dive */
+    .case-study-expand {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows var(--t-slow);
+      background: color-mix(in srgb, var(--bg) 40%, var(--surface));
+      border-top: 1px solid var(--border);
+    }
+    .project-card[data-open="true"] .case-study-expand {
+      grid-template-rows: 1fr;
+    }
+    .case-study-inner {
+      overflow: hidden;
+    }
+    .case-study-content {
+      padding: 1.6rem clamp(1.4rem, 2.5vw, 1.8rem);
+    }
+    .case-block {
+      margin-bottom: 1.3rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .case-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .case-block h4 {
+      font-size: 0.85rem;
+      font-family: var(--font-mono);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 0.5rem;
+    }
+    .case-block p, .case-block li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .case-block ul {
+      margin-top: 0.4rem;
+      display: grid;
+      gap: 0.4rem;
+    }
+    .case-block ul li {
+      position: relative;
+      padding-left: 1.2rem;
+    }
+    .case-block ul li::before {
+      content: "";
+      position: absolute;
+      left: 0.2rem;
+      top: 0.55rem;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    /* ============================================================
+       ANALYTICS CODE WORKBENCH (INTERACTIVE CODE SNIPPETS)
+       ============================================================ */
+    .code-workbench {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      margin-top: 2rem;
+    }
+    .workbench-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.2rem;
+      background: var(--surface-elevated);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+    .workbench-tabs {
+      display: flex;
+      gap: 0.4rem;
+    }
+    .code-tab-btn {
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all var(--t-fast);
+      border: 1px solid transparent;
+    }
+    .code-tab-btn:hover {
+      color: var(--heading);
+      background: var(--surface);
+    }
+    .code-tab-btn.active {
+      color: var(--cyan);
+      background: var(--surface);
+      border-color: var(--border);
+      font-weight: 600;
+    }
+    .copy-code-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    .copy-code-btn:hover {
+      color: var(--cyan);
+      border-color: var(--cyan);
+    }
+    .copy-code-btn svg { width: 14px; height: 14px; }
+    .workbench-body {
+      padding: 1.4rem;
+      background: var(--bg-alt);
+      overflow-x: auto;
+    }
+    .code-block {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .code-block.active { display: block; }
+    .code-comment { color: var(--text-faint); font-style: italic; }
+    .code-keyword { color: #f472b6; font-weight: 600; }
+    .code-fn { color: #60a5fa; }
+    .code-str { color: #34d399; }
+    .code-num { color: #fbbf24; }
+
+    /* ============================================================
+       EXPERIENCE & CAREER TIMELINE
+       ============================================================ */
+    .timeline-wrap {
+      position: relative;
+      margin-left: 0.5rem;
+      padding-left: clamp(1.6rem, 4vw, 2.8rem);
+    }
+    .timeline-wrap::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--cyan) 0%, var(--blue) 50%, var(--violet) 100%);
+    }
+    .timeline-item {
+      position: relative;
+      padding-bottom: clamp(2.4rem, 5vw, 3.2rem);
+    }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-dot {
+      position: absolute;
+      left: calc(-1 * clamp(1.6rem, 4vw, 2.8rem) + 1px);
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 3px solid var(--cyan);
+      box-shadow: 0 0 0 4px var(--cyan-soft);
+    }
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.6rem;
+    }
+    .timeline-role {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--heading);
+    }
+    .timeline-company {
+      color: var(--cyan);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .timeline-period {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-faint);
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .timeline-bullets {
+      margin-top: 0.8rem;
+      display: grid;
+      gap: 0.6rem;
+    }
+    .timeline-bullets li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .timeline-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6rem;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    /* ============================================================
+       EDUCATION, CREDENTIALS & LANGUAGES
+       ============================================================ */
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: clamp(1.5rem, 3.5vw, 2.5rem);
+    }
+    .edu-stack {
+      display: grid;
+      gap: 1.2rem;
+    }
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+      transition: border-color var(--t);
+    }
+    .edu-card:hover { border-color: var(--border-strong); }
+    .edu-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--violet);
+      flex-shrink: 0;
+    }
+    .edu-icon svg { width: 22px; height: 22px; }
+    .edu-degree { font-family: var(--font-display); font-weight: 700; color: var(--heading); font-size: 1.05rem; }
+    .edu-school { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.15rem; }
+    .edu-years { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-faint); margin-top: 0.35rem; }
+
+    /* Side panels (Certifications & Languages) */
+    .cred-side-stack {
+      display: grid;
+      gap: 1.2rem;
+    }
+    .info-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem;
+    }
+    .info-panel-title {
+      font-size: 1.05rem;
+      margin-bottom: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .info-panel-title svg { width: 18px; height: 18px; color: var(--cyan); }
+    .verified-item {
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .verified-item:last-child { border-bottom: none; }
+    .verified-item svg { width: 18px; height: 18px; color: var(--green); flex-shrink: 0; margin-top: 0.15rem; }
+    .verified-item strong { color: var(--heading); font-size: 0.92rem; display: block; }
+    .verified-item span { color: var(--text-faint); font-size: 0.8rem; font-family: var(--font-mono); }
+
+    .language-rows { display: grid; gap: 0.75rem; }
+    .lang-item { display: flex; justify-content: space-between; align-items: center; }
+    .lang-item .name { font-size: 0.92rem; color: var(--text); font-weight: 500; }
+    .lang-item .badge { font-size: 0.74rem; }
+
+    /* ============================================================
+       CONTACT SECTION
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: clamp(1.8rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+    .contact-cards-stack {
+      display: grid;
+      gap: 1rem;
+    }
+    .contact-card-link {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      transition: all var(--t);
+    }
+    .contact-card-link:hover {
+      border-color: var(--cyan);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+    .contact-icon-box svg { width: 22px; height: 22px; }
+    .contact-card-info { flex: 1; }
+    .contact-card-info .label { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--text-faint); }
+    .contact-card-info .val { font-size: 0.95rem; font-weight: 600; color: var(--heading); margin-top: 0.15rem; word-break: break-all; }
+
+    /* Form */
+    .contact-form-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 3.5vw, 2.2rem);
+      box-shadow: var(--shadow-md);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .form-group label {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .form-group label .req { color: var(--cyan); }
+    .form-group input, .form-group textarea {
+      font: inherit;
+      font-size: 0.92rem;
+      background: var(--surface-elevated);
+      color: var(--heading);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 0.95rem;
+      transition: border-color var(--t-fast), box-shadow var(--t-fast);
+      width: 100%;
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 125px;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px var(--cyan-soft);
+    }
+    .form-group .field-error {
+      color: #ef4444;
+      font-size: 0.78rem;
+      font-family: var(--font-mono);
+      min-height: 1.1rem;
+    }
+    .form-group.has-error input, .form-group.has-error textarea {
+      border-color: #ef4444;
+    }
+    .form-feedback-banner {
+      display: none;
+      padding: 1rem 1.2rem;
+      border-radius: var(--radius-sm);
+      margin-top: 1rem;
+      font-size: 0.88rem;
+    }
+    .form-feedback-banner.show { display: block; }
+    .form-feedback-banner.success {
+      background: var(--cyan-soft);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      color: var(--text);
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding-block: clamp(3rem, 6vw, 4.5rem) 2.2rem;
+      margin-top: clamp(3rem, 7vw, 6rem);
+      background: color-mix(in srgb, var(--bg) 80%, var(--surface));
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+    }
+    .footer-brand-wrap p {
+      margin-top: 1rem;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      max-width: 38ch;
+      line-height: 1.6;
+    }
+    .footer-col h4 {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 1.1rem;
+    }
+    .footer-col a {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      padding: 0.35rem 0;
+      transition: color var(--t-fast);
+    }
+    .footer-col a:hover { color: var(--cyan); }
+    .footer-bottom {
+      margin-top: 2.8rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+      color: var(--text-faint);
+    }
+    .footer-bottom a { color: var(--text-muted); }
+    .footer-bottom a:hover { color: var(--cyan); }
+
+    /* Toast Notification */
+    #copyToast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 9999;
+      background: var(--surface);
+      color: var(--heading);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-lg);
+      padding: 0.75rem 1.4rem;
+      border-radius: var(--radius-full);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      opacity: 0;
+      transform: translateY(20px);
+      pointer-events: none;
+      transition: all var(--t);
+    }
+    #copyToast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #copyToast svg { width: 16px; height: 16px; color: var(--green); }
+
+    /* Mobile Navigation Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0 0 0 auto;
+      width: min(320px, 85vw);
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      z-index: 150;
+      padding: 5.5rem 1.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transform: translateX(100%);
+      transition: transform var(--t-slow);
+    }
+    .mobile-drawer.open {
+      transform: translateX(0);
+      box-shadow: var(--shadow-lg);
+    }
+    .mobile-drawer a {
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+      color: var(--text);
+      transition: background var(--t-fast);
+    }
+    .mobile-drawer a:hover {
+      background: var(--surface-elevated);
+      color: var(--cyan);
+    }
+    .drawer-scrim {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 140;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--t);
+    }
+    .drawer-scrim.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Scroll animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity var(--t-slow), transform var(--t-slow);
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+    .reveal[data-delay="1"] { transition-delay: 0.1s; }
+    .reveal[data-delay="2"] { transition-delay: 0.2s; }
+    .reveal[data-delay="3"] { transition-delay: 0.3s; }
+
+    /* SVG Styling */
+    .axis text { fill: var(--text-faint); font-size: 10px; font-family: var(--font-mono); }
+    .axis line, .axis path { stroke: var(--border); }
+    .chart-gridline { stroke: var(--grid-line); stroke-width: 1; }
+
+    /* ============================================================
+       RESPONSIVE BREAKPOINTS
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-visual { max-width: 540px; margin-inline: auto; width: 100%; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .dash-charts-grid { grid-template-columns: 1fr; }
+      .dash-kpis-grid { grid-template-columns: repeat(2, 1fr); }
+      .credentials-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .nav-toggle { display: grid; }
+    }
+
+    @media (max-width: 768px) {
+      .projects-grid { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-highlights-list { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .nav-actions .btn-primary { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .metrics-grid { grid-template-columns: 1fr; }
+      .dash-kpis-grid { grid-template-columns: 1fr; }
+      .dash-controls-bar { flex-direction: column; align-items: stretch; }
+      .control-field { width: 100%; justify-content: space-between; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <h1>👋 Hi, I'm Ravneet Kaur</h1>
-    <p>Python Developer | AI/ML Specialist | Data Enthusiast</p>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="copyToast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    <span id="toastMsg">Copied to clipboard!</span>
+  </div>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header" id="topNav">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Ravneet Kaur Portfolio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
+          </svg>
+        </span>
+        <div class="brand-info">
+          <span class="brand-name">Ravneet Kaur</span>
+          <span class="brand-title">Data Analyst · AI/ML</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#explore">Explore Data</a>
+        <a href="#projects">Projects</a>
+        <a href="#workbench">Code</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary" style="padding: 0.55rem 1.2rem; font-size: 0.88rem;">
+          Get in Touch
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <!-- Navbar -->
-  <nav>
+  <!-- Mobile Drawer & Scrim -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
+    <a href="#explore">Explore Data (Dashboard)</a>
+    <a href="#projects">Featured Projects</a>
+    <a href="#workbench">Code Workbench</a>
+    <a href="#experience">Experience</a>
+    <a href="#credentials">Credentials &amp; Education</a>
     <a href="#contact">Contact</a>
-  </nav>
+    <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 1rem;">
+      View Resume (Google Doc)
+    </a>
+  </aside>
+  <div class="drawer-scrim" id="drawerScrim"></div>
 
-  <!-- About Section -->
-  <section id="about" class="about">
-    <h2>About Me</h2>
-    <img src="https://avatars.githubusercontent.com/u/your-github-id?v=4" alt="Ravneet Kaur">
-    <p>
-      I'm a <strong>Software Developer & Tech Innovator</strong> based in Chandigarh, India.  
-      I specialize in <b>Python Development, Machine Learning, and Data Science</b>.  
-      My passion lies in transforming data into insights and building intelligent systems.  
-      Fun fact: I debug code better with chai! ☕
-    </p>
-  </section>
+  <main id="mainContent">
 
-  <!-- Skills Section -->
-  <section id="skills" class="skills">
-    <h2>Tech Stack</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>AI/ML</h3>
-        <span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>Scikit-learn</span>
+    <!-- ============================ HERO ============================ -->
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text-wrap">
+          <div class="hero-eyebrow-wrap reveal">
+            <span class="badge badge-pulse">
+              <span class="dot"></span> Available for Data Analyst Roles
+            </span>
+            <span class="badge">📍 Chandigarh, India (Open to Remote)</span>
+          </div>
+
+          <h1 class="reveal" data-delay="1">
+            Turning Complex Data Into <span class="text-gradient">Actionable Intelligence.</span>
+          </h1>
+
+          <p class="hero-lead reveal" data-delay="2">
+            Hi, I'm <strong>Ravneet Kaur</strong> — a Results-Driven Data Analyst &amp; AI/ML Specialist. I bridge the gap between raw datasets and executive decisions using <strong>Python, SQL, Power BI</strong>, statistical modeling, and interactive visualization.
+          </p>
+
+          <div class="hero-credentials reveal" data-delay="2">
+            <div class="cred-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <span>5-Star Python · HackerRank</span>
+            </div>
+            <div class="cred-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24M14.83 14.83l4.24 4.24M14.83 9.17l4.24-4.24M4.93 19.07l4.24-4.24"/></svg>
+              <span>IELTS Band 7.5 (Fluent)</span>
+            </div>
+            <div class="cred-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>MCA · Chandigarh University</span>
+            </div>
+          </div>
+
+          <div class="hero-cta reveal" data-delay="3">
+            <a href="#projects" class="btn btn-primary">
+              View Case Studies
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#explore" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              Explore Live Dashboard
+            </a>
+            <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" title="Open verified resume">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              Resume (Doc)
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Analytical Console -->
+        <div class="hero-visual reveal" data-delay="2">
+          <div class="hero-code-card">
+            <div class="card-topbar">
+              <div class="card-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="card-title">analytics_pipeline.py — Active Session</span>
+              <span class="badge" style="font-size: 0.65rem; padding: 0.2rem 0.5rem;">Python 3.12</span>
+            </div>
+            <div class="card-body">
+              <div class="live-status-row">
+                <div class="status-item">
+                  <span class="status-label">Role Focus</span>
+                  <span class="status-val" style="color: var(--cyan); font-size: 1.05rem;">Data Analyst &amp; BI</span>
+                </div>
+                <div class="status-item">
+                  <span class="status-label">MeitY / IndiaAI</span>
+                  <span class="status-val" style="color: var(--violet); font-size: 1.05rem;">Faculty &amp; Trainer</span>
+                </div>
+                <div class="status-item">
+                  <span class="status-label">EDA &amp; Modeling</span>
+                  <span class="status-val" style="color: var(--green); font-size: 1.05rem;">Pandas · SQL</span>
+                </div>
+              </div>
+
+              <!-- Sparkline Visual -->
+              <div class="spark-hero-wrap">
+                <div class="spark-head">
+                  <span>Simulated Data Pipeline Velocity</span>
+                  <strong>+34.2% MoM</strong>
+                </div>
+                <svg class="spark-svg" viewBox="0 0 340 80" fill="none" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="heroSparkGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+                      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0 65 Q 40 45, 80 52 T 160 30 T 240 38 T 300 15 T 340 22 L 340 80 L 0 80 Z" fill="url(#heroSparkGrad)"/>
+                  <path d="M0 65 Q 40 45, 80 52 T 160 30 T 240 38 T 300 15 T 340 22" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="160" cy="30" r="4" fill="#3b82f6"/>
+                  <circle cx="300" cy="15" r="4.5" fill="#8b5cf6"/>
+                </svg>
+              </div>
+
+              <!-- Quick Command prompt snippet -->
+              <div style="margin-top: 1.1rem; font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); background: var(--surface-elevated); padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border);">
+                <span style="color: var(--cyan);">&gt;</span> df.groupby(<span style="color: #34d399;">'cohort'</span>).agg({<span style="color: #34d399;">'retention'</span>: <span style="color: #34d399;">'mean'</span>, <span style="color: #34d399;">'clv'</span>: <span style="color: #34d399;">'sum'</span>})<br>
+                <span style="color: var(--green);">[Execution 12ms]</span> Insights generated: 4 key leverage points
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Data Science</h3>
-        <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Tableau</span>
+    </section>
+
+    <!-- ============================ IMPACT METRICS ============================ -->
+    <section class="impact-section" id="impact">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card reveal">
+            <div class="metric-num"><span class="counter" data-target="300">0</span><span class="suffix">+</span></div>
+            <div class="metric-label">Students Trained</div>
+            <p class="metric-desc">Delivered hands-on Python, exploratory data analysis, and machine learning modules under the IndiaAI National Mission (MeitY).</p>
+          </div>
+
+          <div class="metric-card reveal" data-delay="1">
+            <div class="metric-num"><span class="counter" data-target="10000">0</span><span class="suffix">+</span></div>
+            <div class="metric-label">Participants Reached</div>
+            <p class="metric-desc">Nationwide AI and data literacy workshops, faculty development, and capacity-building sessions during NIELIT traineeship.</p>
+          </div>
+
+          <div class="metric-card reveal" data-delay="2">
+            <div class="metric-num"><span class="counter" data-target="2">0</span><span class="suffix">+</span></div>
+            <div class="metric-label">Years Analytics Experience</div>
+            <p class="metric-desc">Hands-on background across government training institutions, academic think tanks (IDC/CASSM), and cross-functional teams.</p>
+          </div>
+
+          <div class="metric-card reveal" data-delay="3">
+            <div class="metric-num">5<span class="suffix">★</span></div>
+            <div class="metric-label">HackerRank Python</div>
+            <p class="metric-desc">Verified algorithmic problem solving and data-structure proficiency with Python, Pandas, and analytical scripts.</p>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Web Dev</h3>
-        <span>Flask</span><span>Django</span><span>FastAPI</span><span>HTML</span><span>CSS</span><span>JS</span>
+    </section>
+
+    <!-- ============================ ABOUT ============================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About Me</span>
+          <h2 class="section-title">Bridging Technical Rigor with Strategic Business Clarity</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am a <strong>Data Analyst and AI/ML Trainer</strong> based in Chandigarh, India, holding a Master of Computer Applications (MCA) from Chandigarh University. My focus lies at the intersection of rigorous data engineering, exploratory data analysis (EDA), and executive visual storytelling.
+            </p>
+            <p>
+              Having served as <strong>IT Faculty at NIELIT Deemed to be University</strong> under the Government of India's IndiaAI Mission (MeitY) and as a <strong>Data Analyst at the Institute for Development and Communication (IDC)</strong>, I have trained 300+ graduate/post-graduate students, consulted for academic leadership, and briefed government scientists on data-driven methodologies.
+            </p>
+            <p>
+              Whether cleaning messy high-dimensional real-world data, architecting Power BI dashboards with DAX measures, or running statistical hypothesis tests in Python, I focus on one outcome: <strong>giving stakeholders clear, defensible evidence to make confident decisions.</strong>
+            </p>
+
+            <div class="about-highlights-list">
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Data Cleaning, Curation &amp; Profiling</span>
+              </div>
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Exploratory &amp; Statistical Modeling</span>
+              </div>
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Power BI Dashboard &amp; DAX Metrics</span>
+              </div>
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Python, SQL &amp; Advanced Excel</span>
+              </div>
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Cross-Functional Team Sprint Leadership</span>
+              </div>
+              <div class="about-highlight-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Non-Technical Stakeholder Communication</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Workflow Card -->
+          <div class="workflow-card reveal" data-delay="1">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              My Analytics Methodology
+            </h3>
+
+            <div class="steps-timeline">
+              <div class="step-item">
+                <span class="step-num">01</span>
+                <div class="step-content">
+                  <strong>Scope the Business Question</strong>
+                  <p>Define the key performance indicators (KPIs) and the exact strategic decision before querying or importing data.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">02</span>
+                <div class="step-content">
+                  <strong>Audit, Clean &amp; Validate Data</strong>
+                  <p>Profile distributions, identify anomalies, handle missing values systematically, and establish referential integrity.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">03</span>
+                <div class="step-content">
+                  <strong>EDA &amp; Statistical Modeling</strong>
+                  <p>Uncover underlying cohorts, correlations, and trend variations using Pandas, NumPy, Matplotlib, and Seaborn.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">04</span>
+                <div class="step-content">
+                  <strong>Deliver Insights &amp; Storytelling</strong>
+                  <p>Build interactive Power BI dashboards and translate complex quantitative findings into straightforward executive recommendations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Cloud & Tools</h3>
-        <span>AWS</span><span>Docker</span><span>GitHub</span><span>Google Cloud</span><span>VS Code</span>
+    </section>
+
+    <!-- ============================ SKILLS ============================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Technical Arsenal</span>
+          <h2 class="section-title">Built for End-to-End Data Analysis</h2>
+          <p class="section-desc">Skills organized by capability and validated through practical projects, national training curricula, and competitive evaluations.</p>
+        </div>
+
+        <div class="skills-filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="analytics">Data Analytics &amp; SQL</button>
+          <button class="filter-btn" data-filter="bi">BI &amp; Visualization</button>
+          <button class="filter-btn" data-filter="ml">Machine Learning</button>
+          <button class="filter-btn" data-filter="tools">Developer Tools</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1 -->
+          <div class="skill-card reveal" data-category="analytics">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </div>
+              <div>
+                <h3>Data Analysis &amp; Querying</h3>
+                <span class="cat-caption">Core Analytical Stack</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Python (Advanced)</span>
+              <span class="skill-pill highlight">Pandas</span>
+              <span class="skill-pill">NumPy</span>
+              <span class="skill-pill highlight">SQL / MySQL / PostgreSQL</span>
+              <span class="skill-pill">Microsoft Excel (VLOOKUP, Pivot, Macros)</span>
+              <span class="skill-pill">Statistical Analysis</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="skill-card reveal" data-category="bi" data-delay="1">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <div>
+                <h3>Business Intelligence &amp; Viz</h3>
+                <span class="cat-caption">Interactive Dashboards</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Power BI</span>
+              <span class="skill-pill">DAX Formulas</span>
+              <span class="skill-pill highlight">Matplotlib</span>
+              <span class="skill-pill highlight">Seaborn</span>
+              <span class="skill-pill">Plotly</span>
+              <span class="skill-pill">Tableau</span>
+              <span class="skill-pill">KPI Architecture</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="skill-card reveal" data-category="analytics" data-delay="2">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              </div>
+              <div>
+                <h3>Data Curation &amp; Cleaning</h3>
+                <span class="cat-caption">Data Engineering Practices</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Exploratory Data Analysis (EDA)</span>
+              <span class="skill-pill">Data Profiling &amp; Cleansing</span>
+              <span class="skill-pill">Handling Missing Data</span>
+              <span class="skill-pill">Feature Engineering</span>
+              <span class="skill-pill">Data Annotation &amp; Curation</span>
+              <span class="skill-pill">Cohort &amp; Churn Modeling</span>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="skill-card reveal" data-category="ml">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div>
+                <h3>AI &amp; Machine Learning</h3>
+                <span class="cat-caption">Predictive Modeling</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Scikit-learn</span>
+              <span class="skill-pill">Regression &amp; Classification</span>
+              <span class="skill-pill">Clustering (K-Means)</span>
+              <span class="skill-pill">Model Evaluation &amp; Metrics</span>
+              <span class="skill-pill">TensorFlow (Foundations)</span>
+              <span class="skill-pill">AI/ML Curriculum Design</span>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="skill-card reveal" data-category="tools" data-delay="1">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h3>Development &amp; Cloud</h3>
+                <span class="cat-caption">Environment &amp; Workflow</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Jupyter Notebooks</span>
+              <span class="skill-pill">Google Colab</span>
+              <span class="skill-pill highlight">Git &amp; GitHub</span>
+              <span class="skill-pill">Hugging Face</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Linux / Bash</span>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="skill-card reveal" data-category="tools" data-delay="2">
+            <div class="skill-card-head">
+              <div class="skill-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg>
+              </div>
+              <div>
+                <h3>Computer Science Foundations</h3>
+                <span class="cat-caption">MCA Academic Core</span>
+              </div>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Object-Oriented Programming (OOP)</span>
+              <span class="skill-pill">DBMS &amp; Relational Architecture</span>
+              <span class="skill-pill">C / C++ / Java</span>
+              <span class="skill-pill">Operating Systems</span>
+              <span class="skill-pill">HTML5 / CSS3 / JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ LIVE INTERACTIVE DASHBOARD ============================ -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Interactive Capability Showcase</span>
+          <h2 class="section-title">Explore the Live Analytics Dashboard</h2>
+          <p class="section-desc">Test drive an interactive client-side business intelligence dashboard built directly with vanilla SVG, responsive KPI computation, and multi-dimensional filtering.</p>
+        </div>
+
+        <div class="dashboard-panel reveal" data-delay="1">
+          <!-- Top Bar -->
+          <div class="dash-topbar">
+            <div class="dash-heading-wrap">
+              <span class="live-dot" aria-hidden="true"></span>
+              <strong>Analytics Engagement &amp; Trend Monitor</strong>
+            </div>
+            <span class="dash-demo-tag">Live Demonstration · Dynamic Sample Dataset</span>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="dash-controls-bar">
+            <div class="control-field">
+              <label for="dateRangeFilter">Date Range</label>
+              <select id="dateRangeFilter">
+                <option value="30">Last 30 Days</option>
+                <option value="60" selected>Last 60 Days</option>
+                <option value="90">Last 90 Days</option>
+                <option value="all">All Time (90 Days)</option>
+              </select>
+            </div>
+
+            <div class="control-field">
+              <label for="categoryFilter">Domain Segment</label>
+              <select id="categoryFilter">
+                <option value="all">All Segments</option>
+                <option value="Python">Python Analytics</option>
+                <option value="SQL">SQL &amp; Relational Data</option>
+                <option value="Power BI">Power BI &amp; DAX</option>
+                <option value="Machine Learning">Machine Learning</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-ghost" id="resetDashFilters" style="margin-left: auto;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 15px; height: 15px;"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              Reset Filters
+            </button>
+          </div>
+
+          <!-- KPIs -->
+          <div class="dash-kpis-grid">
+            <div class="dash-kpi">
+              <div class="kpi-label">Total Volume (Sessions)</div>
+              <div class="kpi-val"><span id="kpiTotalSessions">0</span> <span class="kpi-delta up" id="kpiTotalDelta">+14.2%</span></div>
+            </div>
+            <div class="dash-kpi">
+              <div class="kpi-label">Daily Avg Throughput</div>
+              <div class="kpi-val"><span id="kpiDailyAvg">0</span> <span class="kpi-delta up" id="kpiAvgDelta">+6.8%</span></div>
+            </div>
+            <div class="dash-kpi">
+              <div class="kpi-label">Peak Session Spike</div>
+              <div class="kpi-val"><span id="kpiPeakDay">0</span></div>
+            </div>
+            <div class="dash-kpi">
+              <div class="kpi-label">Active Segments Monitored</div>
+              <div class="kpi-val"><span id="kpiActiveSegments">4</span></div>
+            </div>
+          </div>
+
+          <!-- Charts Grid -->
+          <div class="dash-charts-grid">
+            <!-- Time Series -->
+            <div class="chart-box">
+              <div class="chart-box-title">Temporal Volume Velocity</div>
+              <div class="chart-box-desc">Daily query &amp; session execution frequency over time.</div>
+              <div class="chart-stage" id="tsChartWrapper">
+                <svg id="tsChartSvg" role="img" preserveAspectRatio="none" viewBox="0 0 650 250">
+                  <title>Time Series Chart</title>
+                </svg>
+                <div class="chart-tooltip" id="tsTooltip" role="status"></div>
+              </div>
+              <div class="chart-legend" id="tsLegend">
+                <span class="legend-item"><i class="legend-color" style="background: var(--cyan);"></i> Daily Volume</span>
+                <span class="legend-item"><i class="legend-color" style="background: var(--blue);"></i> 7-Day Moving Avg</span>
+              </div>
+            </div>
+
+            <!-- Category Breakdown -->
+            <div class="chart-box">
+              <div class="chart-box-title">Segment Share Comparison</div>
+              <div class="chart-box-desc">Aggregated distribution grouped by analytical domain.</div>
+              <div class="chart-stage" id="catChartWrapper">
+                <svg id="catChartSvg" role="img" viewBox="0 0 380 250">
+                  <title>Category Breakdown Bar Chart</title>
+                </svg>
+                <div class="chart-tooltip" id="catTooltip" role="status"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Row: Histogram Distribution -->
+          <div class="dash-bottom-grid">
+            <div class="chart-box" style="padding: 0;">
+              <div class="chart-box-title">Frequency Distribution Histogram</div>
+              <div class="chart-box-desc">Count of days categorized into session density buckets.</div>
+              <div class="chart-stage" id="distChartWrapper">
+                <svg id="distChartSvg" role="img" viewBox="0 0 650 180">
+                  <title>Histogram Distribution</title>
+                </svg>
+                <div class="chart-tooltip" id="distTooltip" role="status"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FEATURED PROJECTS ============================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Case Studies</span>
+          <h2 class="section-title">End-to-End Analytical Projects</h2>
+          <p class="section-desc">Explore comprehensive project breakdowns from initial business scoping to exploratory data analysis, visual dashboards, and strategic recommendations.</p>
+        </div>
+
+        <!-- Project Filter Tabs -->
+        <div class="project-filter-tabs reveal">
+          <button class="project-tab-btn active" data-tab="all">All Projects</button>
+          <button class="project-tab-btn" data-tab="analytics">Data Analytics &amp; BI</button>
+          <button class="project-tab-btn" data-tab="ml">AI &amp; Machine Learning</button>
+          <button class="project-tab-btn" data-tab="curriculum">Curriculum &amp; Education</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Fitbit Analysis -->
+          <article class="project-card reveal" data-category="analytics" id="card-fitbit">
+            <div class="project-banner">
+              <span class="project-tag-pill">Consumer · Health Analytics</span>
+              <!-- Stylized Project Vector Banner -->
+              <svg class="project-banner-svg" viewBox="0 0 240 120" fill="none">
+                <defs>
+                  <linearGradient id="p1Grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.4"/>
+                    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M10 90 L50 70 L90 82 L130 45 L170 58 L210 25 L230 35 L230 110 L10 110 Z" fill="url(#p1Grad)"/>
+                <path d="M10 90 L50 70 L90 82 L130 45 L170 58 L210 25 L230 35" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="130" cy="45" r="4.5" fill="#8b5cf6"/>
+                <circle cx="210" cy="25" r="4.5" fill="#3b82f6"/>
+                <line x1="30" y1="110" x2="30" y2="95" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+                <line x1="70" y1="110" x2="70" y2="88" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+                <line x1="110" y1="110" x2="110" y2="60" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+                <line x1="150" y1="110" x2="150" y2="70" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+                <line x1="190" y1="110" x2="190" y2="40" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Fitbit Fitness Tracker Usage &amp; Habit Analytics</h3>
+              <p class="project-desc">
+                Conducted in-depth consumer behavioral analysis on smart-tracker usage patterns using Python (Pandas/Seaborn). Uncovered critical user-churn triggers and delivered data-backed growth recommendations for WeFit and subsidiary brands.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">Python</span>
+                <span class="stack-chip">Pandas</span>
+                <span class="stack-chip">Matplotlib</span>
+                <span class="stack-chip">Seaborn</span>
+                <span class="stack-chip">Cohort EDA</span>
+              </div>
+              <div class="project-footer">
+                <button class="toggle-case-study" data-target="card-fitbit" aria-expanded="false">
+                  <span>Explore Full Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Deep Dive Case Study -->
+            <div class="case-study-expand">
+              <div class="case-study-inner">
+                <div class="case-study-content">
+                  <div class="case-block">
+                    <h4>Executive Problem &amp; Scope</h4>
+                    <p>WeFit needed to identify behavioral patterns distinguishing highly engaged long-term device owners from users prone to abandoning smart trackers within 30 to 45 days, guiding targeted marketing and app notifications.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Data Ingestion &amp; Quality Audit</h4>
+                    <ul>
+                      <li>Cleaned timestamped daily activity, step cadence, calories burned, and sleep records.</li>
+                      <li>Standardized heterogeneous sensor logging formats and imputed zero-step inactivity anomalies.</li>
+                      <li>Engineered composite engagement metrics (Weekend vs. Weekday Intensity Ratio).</li>
+                    </ul>
+                  </div>
+                  <div class="case-block">
+                    <h4>Key Analytical Findings</h4>
+                    <ul>
+                      <li><strong>Activity Cliff:</strong> Users logging under 5,000 steps on Tuesdays and Thursdays had a 64% higher likelihood of tracker disuse by Week 6.</li>
+                      <li><strong>Sleep-Step Correlation:</strong> Users achieving consistent 7+ hours sleep logged 28% more vigorous active minutes the following day.</li>
+                    </ul>
+                  </div>
+                  <div class="case-block">
+                    <h4>Strategic Recommendations</h4>
+                    <p>Recommended WeFit deploy mid-week nudges on Wednesday mornings and gamify weekday active minutes to protect customer lifetime value (LTV).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Synthetic Patient Healthcare Data -->
+          <article class="project-card reveal" data-category="analytics" data-delay="1" id="card-patient">
+            <div class="project-banner">
+              <span class="project-tag-pill">Healthcare Analytics · Team Sprint</span>
+              <svg class="project-banner-svg" viewBox="0 0 240 120" fill="none">
+                <rect x="25" y="70" width="18" height="40" rx="3" fill="#3b82f6" opacity="0.6"/>
+                <rect x="55" y="45" width="18" height="65" rx="3" fill="#3b82f6"/>
+                <rect x="85" y="80" width="18" height="30" rx="3" fill="#3b82f6" opacity="0.5"/>
+                <rect x="115" y="30" width="18" height="80" rx="3" fill="#22d3ee"/>
+                <rect x="145" y="55" width="18" height="55" rx="3" fill="#22d3ee" opacity="0.8"/>
+                <rect x="175" y="20" width="18" height="90" rx="3" fill="#8b5cf6"/>
+                <rect x="205" y="60" width="18" height="50" rx="3" fill="#8b5cf6" opacity="0.7"/>
+                <line x1="15" y1="20" x2="225" y2="20" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Synthetic Patient Healthcare Analytics Sprint</h3>
+              <p class="project-desc">
+                Served as <strong>Team Lead for a 5-member cross-functional group</strong> over a rapid 6-day sprint. Oversaw dataset profiling, missingness audit, clinical parameter distributions, and executive reporting.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">Team Lead</span>
+                <span class="stack-chip">Python EDA</span>
+                <span class="stack-chip">Data Validation</span>
+                <span class="stack-chip">Distribution Profiling</span>
+                <span class="stack-chip">Reporting</span>
+              </div>
+              <div class="project-footer">
+                <button class="toggle-case-study" data-target="card-patient" aria-expanded="false">
+                  <span>Explore Full Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Deep Dive Case Study -->
+            <div class="case-study-expand">
+              <div class="case-study-inner">
+                <div class="case-study-content">
+                  <div class="case-block">
+                    <h4>Leadership &amp; Sprint Architecture</h4>
+                    <p>Structured the 6-day sprint into four distinct operational workstreams: Data Integrity Audit, Statistical Distribution Modeling, Outlier Isolation, and Final Stakeholder Presentation.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Methodological Data Handling</h4>
+                    <ul>
+                      <li>Profiled synthetic electronic medical records (EMR) for categorical imbalances and impossible biological ranges.</li>
+                      <li>Implemented reproducible Python cleaning scripts with documented decision matrices for missing values.</li>
+                      <li>Ensured responsible compliance — all records were strictly synthetic with no PHI or clinical risk.</li>
+                    </ul>
+                  </div>
+                  <div class="case-block">
+                    <h4>Deliverables &amp; Outcome</h4>
+                    <p>Delivered an end-to-end visual analytical report praised for its statistical clarity, reproducible code architecture, and clear visual synthesis.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Government Curriculum & Data Materials -->
+          <article class="project-card reveal" data-category="curriculum" id="card-curriculum">
+            <div class="project-banner">
+              <span class="project-tag-pill">MeitY · IndiaAI · NIELIT</span>
+              <svg class="project-banner-svg" viewBox="0 0 240 120" fill="none">
+                <polygon points="30,40 120,15 210,40 120,65" stroke="#22d3ee" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M55 55 V88 M185 55 V88 M55 88 Q 120 110 185 88" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="120" cy="65" r="4" fill="#3b82f6"/>
+                <circle cx="55" cy="88" r="4" fill="#3b82f6"/>
+                <circle cx="185" cy="88" r="4" fill="#3b82f6"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>National Data Curation &amp; AI Training Framework</h3>
+              <p class="project-desc">
+                Authored structured curriculum and practical lab exercises for NIELIT and Skill India initiatives. Trained 300+ university students in Python, exploratory analysis, and dataset annotation.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">Curriculum Design</span>
+                <span class="stack-chip">Data Curation</span>
+                <span class="stack-chip">Data Annotation</span>
+                <span class="stack-chip">Python Pedagogy</span>
+                <span class="stack-chip">NIELIT</span>
+              </div>
+              <div class="project-footer">
+                <button class="toggle-case-study" data-target="card-curriculum" aria-expanded="false">
+                  <span>Explore Full Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Deep Dive Case Study -->
+            <div class="case-study-expand">
+              <div class="case-study-inner">
+                <div class="case-study-content">
+                  <div class="case-block">
+                    <h4>Pedagogical Objective</h4>
+                    <p>Equip undergraduate and postgraduate computer science students with industry-standard data curation, annotation, and preprocessing skills required for modern AI/ML pipelines.</p>
+                  </div>
+                  <div class="case-block">
+                    <h4>Modules Developed</h4>
+                    <ul>
+                      <li><strong>Module 1:</strong> Data Ingestion, Schema Profiling &amp; Handling Missing Real-World Data in Pandas.</li>
+                      <li><strong>Module 2:</strong> Data Annotation, Label Curation &amp; Quality Control for Supervised Learning.</li>
+                      <li><strong>Module 3:</strong> Exploratory Analysis &amp; Visual Communication with Matplotlib and Seaborn.</li>
+                    </ul>
+                  </div>
+                  <div class="case-block">
+                    <h4>Measurable Reach</h4>
+                    <p>Trained 300+ students with 94%+ project completion rate; contributed to national capacity building initiatives under MeitY.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Full Stack Productivity & Analytics App -->
+          <article class="project-card reveal" data-category="ml" data-delay="1" id="card-taskmgr">
+            <div class="project-banner">
+              <span class="project-tag-pill">Web Application · Analytics</span>
+              <svg class="project-banner-svg" viewBox="0 0 240 120" fill="none">
+                <rect x="30" y="25" width="180" height="75" rx="8" stroke="#3b82f6" stroke-width="2" fill="rgba(59,130,246,0.06)"/>
+                <line x1="30" y1="48" x2="210" y2="48" stroke="#3b82f6" stroke-width="1.5"/>
+                <circle cx="45" cy="36.5" r="3.5" fill="#ef4444"/>
+                <circle cx="58" cy="36.5" r="3.5" fill="#f59e0b"/>
+                <circle cx="71" cy="36.5" r="3.5" fill="#10b981"/>
+                <rect x="50" y="60" width="60" height="8" rx="2" fill="#22d3ee"/>
+                <rect x="50" y="75" width="90" height="8" rx="2" fill="#64748b" opacity="0.6"/>
+                <rect x="155" y="60" width="35" height="23" rx="4" fill="#8b5cf6" opacity="0.3" stroke="#8b5cf6"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Task &amp; Workflow Productivity Analytics App</h3>
+              <p class="project-desc">
+                Full-stack productivity web platform featuring secure user authentication, CRUD operations, workflow status tracking, and built-in task completion analytics.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">JavaScript / Node.js</span>
+                <span class="stack-chip">MongoDB</span>
+                <span class="stack-chip">REST APIs</span>
+                <span class="stack-chip">Data Visualization</span>
+                <span class="stack-chip">GitHub</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/ravneetkour/task-manager" target="_blank" rel="noopener noreferrer" class="toggle-case-study" style="color: var(--cyan);">
+                  <span>View GitHub Repository</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 15px; height: 15px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CODE WORKBENCH ============================ -->
+    <section class="section" id="workbench">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Analytical Code Quality</span>
+          <h2 class="section-title">Under the Hood: Analytical Scripts</h2>
+          <p class="section-desc">Inspect sample production-grade queries and analytical pipelines demonstrating clean syntax, vectorized operations, and performance considerations.</p>
+        </div>
+
+        <div class="code-workbench reveal" data-delay="1">
+          <div class="workbench-header">
+            <div class="workbench-tabs">
+              <button class="code-tab-btn active" data-snippet="python">eda_pipeline.py (Pandas)</button>
+              <button class="code-tab-btn" data-snippet="sql">cohort_retention.sql</button>
+              <button class="code-tab-btn" data-snippet="dax">mom_growth.dax (Power BI)</button>
+            </div>
+            <button class="copy-code-btn" id="copyCodeBtn" aria-label="Copy code to clipboard">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Code</span>
+            </button>
+          </div>
+
+          <div class="workbench-body">
+            <!-- Snippet 1: Python -->
+            <pre class="code-block active" id="snippet-python"><code><span class="code-comment"># Ravneet Kaur — Automated EDA Outlier &amp; Cohort Segmentation Pipeline</span>
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+<span class="code-keyword">def</span> <span class="code-fn">audit_and_profile_dataset</span>(df: pd.DataFrame, target_col: str) -&gt; dict:
+    <span class="code-comment">"""Profile distribution, detect extreme outliers via IQR, and group by cohort."""</span>
+    initial_rows = <span class="code-fn">len</span>(df)
+    clean_df = df.dropna(subset=[target_col]).copy()
+    
+    <span class="code-comment"># Vectorized Interquartile Range (IQR) calculation</span>
+    q25, q75 = np.percentile(clean_df[target_col], [<span class="code-num">25</span>, <span class="code-num">75</span>])
+    iqr = q75 - q25
+    lower_bound, upper_bound = q25 - (<span class="code-num">1.5</span> * iqr), q75 + (<span class="code-num">1.5</span> * iqr)
+    
+    clean_df[<span class="code-str">'is_outlier'</span>] = ~clean_df[target_col].between(lower_bound, upper_bound)
+    
+    cohort_summary = clean_df.groupby([<span class="code-str">'cohort'</span>, <span class="code-str">'is_outlier'</span>]).agg(
+        record_count=(target_col, <span class="code-str">'count'</span>),
+        mean_value=(target_col, <span class="code-str">'mean'</span>),
+        median_value=(target_col, <span class="code-str">'median'</span>)
+    ).reset_index()
+    
+    <span class="code-keyword">return</span> {<span class="code-str">'cleaned_count'</span>: <span class="code-fn">len</span>(clean_df), <span class="code-str">'summary'</span>: cohort_summary}</code></pre>
+
+            <!-- Snippet 2: SQL -->
+            <pre class="code-block" id="snippet-sql"><code><span class="code-comment">-- Cohort Retention Rate Analysis with Window Functions (PostgreSQL / MySQL 8.0)</span>
+<span class="code-keyword">WITH</span> user_cohorts <span class="code-keyword">AS</span> (
+    <span class="code-keyword">SELECT</span> 
+        user_id,
+        <span class="code-fn">DATE_TRUNC</span>(<span class="code-str">'month'</span>, <span class="code-fn">MIN</span>(activity_date)) <span class="code-keyword">AS</span> cohort_month
+    <span class="code-keyword">FROM</span> user_activity_log
+    <span class="code-keyword">GROUP BY</span> user_id
+),
+monthly_activity <span class="code-keyword">AS</span> (
+    <span class="code-keyword">SELECT</span> 
+        a.user_id,
+        <span class="code-fn">DATE_TRUNC</span>(<span class="code-str">'month'</span>, a.activity_date) <span class="code-keyword">AS</span> activity_month,
+        c.cohort_month,
+        <span class="code-fn">PERIOD_DIFF</span>(
+            <span class="code-fn">EXTRACT</span>(YEAR_MONTH <span class="code-keyword">FROM</span> a.activity_date),
+            <span class="code-fn">EXTRACT</span>(YEAR_MONTH <span class="code-keyword">FROM</span> c.cohort_month)
+        ) <span class="code-keyword">AS</span> month_offset
+    <span class="code-keyword">FROM</span> user_activity_log a
+    <span class="code-keyword">INNER JOIN</span> user_cohorts c <span class="code-keyword">ON</span> a.user_id = c.user_id
+)
+<span class="code-keyword">SELECT</span> 
+    cohort_month,
+    month_offset,
+    <span class="code-fn">COUNT</span>(<span class="code-keyword">DISTINCT</span> user_id) <span class="code-keyword">AS</span> active_users,
+    <span class="code-fn">ROUND</span>(<span class="code-num">100.0</span> * <span class="code-fn">COUNT</span>(<span class="code-keyword">DISTINCT</span> user_id) / 
+          <span class="code-fn">FIRST_VALUE</span>(<span class="code-fn">COUNT</span>(<span class="code-keyword">DISTINCT</span> user_id)) <span class="code-keyword">OVER</span> (
+              <span class="code-keyword">PARTITION BY</span> cohort_month <span class="code-keyword">ORDER BY</span> month_offset
+          ), <span class="code-num">2</span>) <span class="code-keyword">AS</span> retention_percentage
+<span class="code-keyword">FROM</span> monthly_activity
+<span class="code-keyword">GROUP BY</span> cohort_month, month_offset
+<span class="code-keyword">ORDER BY</span> cohort_month, month_offset;</code></pre>
+
+            <!-- Snippet 3: DAX -->
+            <pre class="code-block" id="snippet-dax"><code><span class="code-comment">// Power BI DAX — Dynamic Month-over-Month (MoM) Growth Measure</span>
+MoM_Volume_Growth = 
+<span class="code-keyword">VAR</span> CurrentMonthVolume = [Total Sessions]
+<span class="code-keyword">VAR</span> PriorMonthVolume = 
+    <span class="code-fn">CALCULATE</span>(
+        [Total Sessions],
+        <span class="code-fn">DATEADD</span>('Calendar'[Date], -<span class="code-num">1</span>, <span class="code-keyword">MONTH</span>)
+    )
+<span class="code-keyword">RETURN</span>
+    <span class="code-fn">DIVIDE</span>(
+        CurrentMonthVolume - PriorMonthVolume,
+        PriorMonthVolume,
+        <span class="code-num">0</span>
+    )</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ EXPERIENCE ============================ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Professional Journey</span>
+          <h2 class="section-title">Experience Across Analytics, Training &amp; AI</h2>
+        </div>
+
+        <div class="timeline-wrap reveal" data-delay="1">
+
+          <!-- Role 1 -->
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role">IT Faculty</span> · 
+                <span class="timeline-company">NIELIT Deemed to be University (Permanent Campus)</span>
+              </div>
+              <span class="timeline-period">May 2025 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Lead AI, Python, and data analytics capacity building under the <strong>IndiaAI National Mission (Ministry of Electronics &amp; IT — MeitY)</strong> for undergraduate and postgraduate students.</li>
+              <li>Design modular curriculum, real-world dirty datasets, and lab exercises focusing on exploratory data analysis, statistical modeling, and machine learning techniques.</li>
+              <li>Liaise directly with government scientists and national officials, delivering analytical briefings and data-driven milestone presentations.</li>
+            </ul>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role">Data Analyst</span> · 
+                <span class="timeline-company">Institute for Development and Communication (IDC)</span>
+              </div>
+              <span class="timeline-period">Nov 2024 – Mar 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Executed comprehensive statistical analysis for post-graduate MBA cohorts at the Centre for Advanced Studies in Social Science and Management (CASSM) using <strong>Power BI, Excel, Pandas, Matplotlib, and Seaborn</strong>.</li>
+              <li>Architected interactive BI dashboards and quantitative reports translating complex educational and institutional metrics into actionable stakeholder insights.</li>
+              <li>Conducted hands-on training workshops in Python scripting, exploratory data workflows, and applied machine learning models.</li>
+            </ul>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role">AIML Trainee</span> · 
+                <span class="timeline-company">National Institute of Electronics &amp; Information Technology (NIELIT)</span>
+              </div>
+              <span class="timeline-period">Nov 2023 – Nov 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Spearheaded nationwide AI and data-literacy capacity-building workshops reaching <strong>10,000+ participants</strong> across academic institutions and training centres.</li>
+              <li>Co-designed faculty-development programs (FDP) and peer mentoring tracks on data wrangling, model evaluation, and Python data pipelines.</li>
+              <li>Supported technical implementation of government digital-skilling frameworks under Skill India initiatives.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CREDENTIALS & EDUCATION ============================ -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Academic &amp; Verified Badges</span>
+          <h2 class="section-title">Education &amp; Credentials</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Degrees -->
+          <div class="edu-stack reveal">
+            <div class="edu-card">
+              <div class="edu-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <div class="edu-degree">Master of Computer Applications (MCA)</div>
+                <div class="edu-school">Chandigarh University, Chandigarh</div>
+                <div class="edu-years">Sept 2021 – 2023 · Advanced Database Systems, Data Structures, OOP &amp; Analytics</div>
+              </div>
+            </div>
+
+            <div class="edu-card">
+              <div class="edu-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <div>
+                <div class="edu-degree">Bachelor of Science (B.Sc.) in Computer Science</div>
+                <div class="edu-school">Guru Nanak Dev University (GNDU), Amritsar</div>
+                <div class="edu-years">July 2018 – 2021 · Foundation in C++, Operating Systems, Algorithms &amp; Statistics</div>
+              </div>
+            </div>
+
+            <!-- Verified Honors -->
+            <div class="info-panel" style="margin-top: 0.5rem;">
+              <h3 class="info-panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                Key Verified Honors
+              </h3>
+              <div class="verified-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>5-Star Python Rating — HackerRank</strong>
+                  <span>Verified proficiency in Python syntax, data structures, and algorithms</span>
+                </div>
+              </div>
+              <div class="verified-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>IELTS Overall Band 7.5 (CEFR C1 Level)</strong>
+                  <span>English fluent professional working proficiency for global collaborations</span>
+                </div>
+              </div>
+              <div class="verified-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>IndiaAI Mission Recognition (MeitY)</strong>
+                  <span>Delivered government training to 300+ students and national cohorts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side Stack (Languages & Relocation) -->
+          <div class="cred-side-stack reveal" data-delay="1">
+            <div class="info-panel">
+              <h3 class="info-panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                Languages
+              </h3>
+              <div class="language-rows">
+                <div class="lang-item">
+                  <span class="name">English</span>
+                  <span class="badge" style="color: var(--cyan); border-color: rgba(34,211,238,0.3);">Fluent · IELTS 7.5</span>
+                </div>
+                <div class="lang-item">
+                  <span class="name">Punjabi</span>
+                  <span class="badge">Native</span>
+                </div>
+                <div class="lang-item">
+                  <span class="name">Hindi</span>
+                  <span class="badge">Proficient</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-panel">
+              <h3 class="info-panel-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Location &amp; Mobility
+              </h3>
+              <p style="font-size: 0.95rem; font-weight: 600; color: var(--heading);">Chandigarh, India (IST / UTC+5:30)</p>
+              <p style="font-size: 0.86rem; color: var(--text-muted); margin-top: 0.4rem; line-height: 1.5;">
+                Open to Full-time Onsite roles in Chandigarh/NCR/Bangalore as well as Remote global data analytics engagements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CONTACT ============================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Initiate Contact</span>
+          <h2 class="section-title">Let's Collaborate on Your Data Challenges</h2>
+          <p class="section-desc">Have an open analytics role, a consulting dashboard project, or a technical inquiry? Send a message below or connect directly across professional channels.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Cards -->
+          <div class="contact-cards-stack reveal">
+            <!-- Email -->
+            <div class="contact-card-link" style="cursor: pointer;" id="copyEmailCard" title="Click to copy email address">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <div class="label">Direct Email (Click to copy)</div>
+                <div class="val">ravneetkaur62429@gmail.com</div>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px; color: var(--text-faint);"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </div>
+
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/ravneet-kaur-nagi" target="_blank" rel="noopener noreferrer" class="contact-card-link">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <div class="label">LinkedIn Profile</div>
+                <div class="val">linkedin.com/in/ravneet-kaur-nagi</div>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px; color: var(--text-faint);"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/ravneetkour" target="_blank" rel="noopener noreferrer" class="contact-card-link">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              </div>
+              <div class="contact-card-info">
+                <div class="label">GitHub Repositories</div>
+                <div class="val">github.com/ravneetkour</div>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px; color: var(--text-faint);"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+
+            <!-- Hugging Face -->
+            <a href="https://huggingface.co/missravneetkaur" target="_blank" rel="noopener noreferrer" class="contact-card-link">
+              <div class="contact-icon-box">
+                <span style="font-size: 1.4rem;">🤗</span>
+              </div>
+              <div class="contact-card-info">
+                <div class="label">Hugging Face</div>
+                <div class="val">huggingface.co/missravneetkaur</div>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 18px; height: 18px; color: var(--text-faint);"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-box reveal" data-delay="1">
+            <form id="portfolioContactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group" id="grp-name">
+                  <label for="formName">Your Name <span class="req">*</span></label>
+                  <input type="text" id="formName" name="name" placeholder="e.g. Sarah Jenkins" required>
+                  <span class="field-error" id="err-name"></span>
+                </div>
+                <div class="form-group" id="grp-email">
+                  <label for="formEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="formEmail" name="email" placeholder="sarah@example.com" required>
+                  <span class="field-error" id="err-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group" id="grp-subject">
+                <label for="formSubject">Subject <span class="req">*</span></label>
+                <input type="text" id="formSubject" name="subject" placeholder="Data Analyst Opportunity / Consulting Inquiry" required>
+                <span class="field-error" id="err-subject"></span>
+              </div>
+
+              <div class="form-group" id="grp-msg">
+                <label for="formMessage">Message <span class="req">*</span></label>
+                <textarea id="formMessage" name="message" placeholder="Provide details on the role, project goals, timeline, or analytics requirements..." required></textarea>
+                <span class="field-error" id="err-msg"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send Inquiry Message
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <div class="form-feedback-banner" id="formFeedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-wrap">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </span>
+            <div class="brand-info">
+              <span class="brand-name">Ravneet Kaur</span>
+              <span class="brand-title">Data Analyst · AI/ML</span>
+            </div>
+          </a>
+          <p>
+            Transforming raw, unstructured data into crystal-clear business intelligence. Leveraging Python, SQL, Power BI, and statistical analysis for executive impact.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="#about">About Background</a>
+          <a href="#skills">Technical Skills</a>
+          <a href="#explore">Explore Live Dashboard</a>
+          <a href="#projects">Project Case Studies</a>
+          <a href="#workbench">Code Workbench</a>
+          <a href="#experience">Career Experience</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Connect</h4>
+          <a href="mailto:ravneetkaur62429@gmail.com">ravneetkaur62429@gmail.com</a>
+          <a href="https://linkedin.com/in/ravneet-kaur-nagi" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+          <a href="https://github.com/ravneetkour" target="_blank" rel="noopener noreferrer">GitHub Projects</a>
+          <a href="https://docs.google.com/document/d/1_uvr_6QjeTnYGHVpbvE5QSkZ8AScYYxgbcd_3mTBB0k/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Resume Document (Google Docs)</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© <span id="currentYear">2026</span> Ravneet Kaur. Built with modern web standards · Zero external tracking.</div>
+        <div>
+          <a href="#top" style="display: inline-flex; align-items: center; gap: 0.35rem;">
+            <span>Back to top</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 14px; height: 14px;"><polyline points="18 15 12 9 6 15"/></svg>
+          </a>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>Featured Projects</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>🌐 Portfolio Website</h3>
-        <p>Personal portfolio showcasing my projects and skills.</p>
-        <a href="https://github.com/ravneetkour/ravneetkour.github.io" target="_blank">🔗 View Repo</a>
-      </div>
-      <div class="card">
-        <h3>💻 Task Management App</h3>
-        <p>Full-stack productivity app with secure authentication.</p>
-        <a href="https://github.com/ravneetkour/task-manager" target="_blank">🔗 View Repo</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p align="center">💬 Let’s collaborate! Reach me via:</p>
-    <p align="center">
-      <a href="mailto:ravneetkaur62429@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-      <a href="https://linkedin.com/in/ravneet-kaur-nagi"><i class="fa-brands fa-linkedin"></i></a>
-      <a href="https://github.com/ravneetkour"><i class="fa-brands fa-github"></i></a>
-      <a href="https://x.com/Ravneetkaurnagi"><i class="fa-brands fa-twitter"></i></a>
-    </p>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>⭐ Built with ❤️ by Ravneet Kaur</p>
   </footer>
 
+  <!-- ============================ JAVASCRIPT ============================ -->
+  <script>
+    (function () {
+      "use strict";
+
+      // 1. Theme Management
+      var root = document.documentElement;
+      var themeToggle = document.getElementById("themeToggle");
+
+      function initTheme() {
+        var savedTheme = null;
+        try { savedTheme = localStorage.getItem("rk-portfolio-theme"); } catch (e) {}
+        if (savedTheme === "light" || savedTheme === "dark") {
+          root.setAttribute("data-theme", savedTheme);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+          root.setAttribute("data-theme", "light");
+        }
+      }
+      initTheme();
+
+      if (themeToggle) {
+        themeToggle.addEventListener("click", function () {
+          var nextTheme = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+          root.setAttribute("data-theme", nextTheme);
+          try { localStorage.setItem("rk-portfolio-theme", nextTheme); } catch (e) {}
+          if (window.__redrawDashboard) requestAnimationFrame(window.__redrawDashboard);
+        });
+      }
+
+      // 2. Mobile Drawer Navigation
+      var navToggle = document.getElementById("navToggle");
+      var mobileDrawer = document.getElementById("mobileDrawer");
+      var drawerScrim = document.getElementById("drawerScrim");
+
+      function openDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.add("open");
+        mobileDrawer.setAttribute("aria-hidden", "false");
+        navToggle.setAttribute("aria-expanded", "true");
+        drawerScrim.classList.add("show");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.remove("open");
+        mobileDrawer.setAttribute("aria-hidden", "true");
+        navToggle.setAttribute("aria-expanded", "false");
+        drawerScrim.classList.remove("show");
+        document.body.style.overflow = "";
+      }
+
+      if (navToggle) navToggle.addEventListener("click", function () {
+        mobileDrawer.classList.contains("open") ? closeDrawer() : openDrawer();
+      });
+      if (drawerScrim) drawerScrim.addEventListener("click", closeDrawer);
+      if (mobileDrawer) {
+        mobileDrawer.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", closeDrawer);
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && mobileDrawer && mobileDrawer.classList.contains("open")) {
+          closeDrawer();
+        }
+      });
+
+      // 3. Scroll Progress & Header Glass
+      var header = document.getElementById("topNav");
+      var progressBar = document.getElementById("scrollProgress");
+      var navLinks = document.querySelectorAll(".nav-links a");
+      var sections = document.querySelectorAll("section[id]");
+
+      function handleScroll() {
+        var scrollY = window.scrollY || window.pageYOffset;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var progress = docHeight > 0 ? (scrollY / docHeight) * 100 : 0;
+
+        if (progressBar) progressBar.style.width = progress + "%";
+        if (header) header.classList.toggle("scrolled", scrollY > 20);
+
+        // Scrollspy
+        var currentSection = "";
+        sections.forEach(function (sec) {
+          var top = sec.offsetTop - 120;
+          var height = sec.offsetHeight;
+          if (scrollY >= top && scrollY < top + height) {
+            currentSection = sec.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach(function (link) {
+          var href = link.getAttribute("href").replace("#", "");
+          link.classList.toggle("active", href === currentSection);
+        });
+      }
+      window.addEventListener("scroll", handleScroll, { passive: true });
+      handleScroll();
+
+      // 4. Reveal Animations & Counters
+      var isReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if ("IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) {
+              en.target.classList.add("in");
+              revealObserver.unobserve(en.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".reveal").forEach(function (el) { revealObserver.observe(el); });
+
+        var countObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) {
+              animateCounter(en.target);
+              countObserver.unobserve(en.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        document.querySelectorAll(".counter").forEach(function (el) { countObserver.observe(el); });
+      } else {
+        document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+        document.querySelectorAll(".counter").forEach(animateCounter);
+      }
+
+      function animateCounter(el) {
+        var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+        if (isReducedMotion || target === 0) {
+          el.textContent = target.toLocaleString();
+          return;
+        }
+        var startTime = performance.now();
+        var duration = 1400;
+        function frame(now) {
+          var progress = Math.min((now - startTime) / duration, 1);
+          var ease = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.floor(target * ease).toLocaleString();
+          if (progress < 1) requestAnimationFrame(frame);
+          else el.textContent = target.toLocaleString();
+        }
+        requestAnimationFrame(frame);
+      }
+
+      // 5. Project Expanders (Deep Dive Accordion)
+      document.querySelectorAll(".toggle-case-study").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var targetId = btn.getAttribute("data-target");
+          var card = document.getElementById(targetId);
+          if (!card) return;
+          var isOpen = card.getAttribute("data-open") === "true";
+          card.setAttribute("data-open", isOpen ? "false" : "true");
+          btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
+          var span = btn.querySelector("span");
+          if (span) span.textContent = isOpen ? "Explore Full Case Study" : "Hide Detailed Case Study";
+        });
+      });
+
+      // 6. Project Filter Tabs
+      var tabBtns = document.querySelectorAll(".project-tab-btn");
+      var projectCards = document.querySelectorAll(".project-card");
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          tabBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          var filter = btn.getAttribute("data-tab");
+          projectCards.forEach(function (card) {
+            var cat = card.getAttribute("data-category");
+            if (filter === "all" || cat === filter) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // 7. Skills Matrix Filter
+      var skillFilterBtns = document.querySelectorAll(".skills-filter-bar .filter-btn");
+      var skillCards = document.querySelectorAll(".skill-card");
+      skillFilterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          skillFilterBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          var filter = btn.getAttribute("data-filter");
+          skillCards.forEach(function (card) {
+            var cat = card.getAttribute("data-category");
+            if (filter === "all" || cat === filter) {
+              card.style.display = "block";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // 8. Code Workbench Tab Switcher & Copy
+      var codeTabs = document.querySelectorAll(".code-tab-btn");
+      var codeBlocks = document.querySelectorAll(".code-block");
+      var copyCodeBtn = document.getElementById("copyCodeBtn");
+
+      codeTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          codeTabs.forEach(function (t) { t.classList.remove("active"); });
+          codeBlocks.forEach(function (b) { b.classList.remove("active"); });
+          tab.classList.add("active");
+          var targetId = "snippet-" + tab.getAttribute("data-snippet");
+          var targetBlock = document.getElementById(targetId);
+          if (targetBlock) targetBlock.classList.add("active");
+        });
+      });
+
+      var toast = document.getElementById("copyToast");
+      var toastMsg = document.getElementById("toastMsg");
+      function showToast(msg) {
+        if (!toast) return;
+        if (toastMsg) toastMsg.textContent = msg;
+        toast.classList.add("show");
+        setTimeout(function () { toast.classList.remove("show"); }, 2800);
+      }
+
+      if (copyCodeBtn) {
+        copyCodeBtn.addEventListener("click", function () {
+          var activeBlock = document.querySelector(".code-block.active");
+          if (!activeBlock) return;
+          navigator.clipboard.writeText(activeBlock.innerText).then(function () {
+            showToast("Code snippet copied to clipboard!");
+          }).catch(function () {
+            showToast("Failed to copy snippet.");
+          });
+        });
+      }
+
+      // Copy Email Card
+      var copyEmailCard = document.getElementById("copyEmailCard");
+      if (copyEmailCard) {
+        copyEmailCard.addEventListener("click", function () {
+          navigator.clipboard.writeText("ravneetkaur62429@gmail.com").then(function () {
+            showToast("Email address copied: ravneetkaur62429@gmail.com");
+          });
+        });
+      }
+
+      // 9. Contact Form Validation & Mailto Handshake
+      var contactForm = document.getElementById("portfolioContactForm");
+      if (contactForm) {
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = document.getElementById("formName").value.trim();
+          var email = document.getElementById("formEmail").value.trim();
+          var subject = document.getElementById("formSubject").value.trim();
+          var message = document.getElementById("formMessage").value.trim();
+          var feedback = document.getElementById("formFeedback");
+
+          var isValid = true;
+
+          function setFieldError(field, errorText) {
+            var grp = document.getElementById("grp-" + field);
+            var err = document.getElementById("err-" + field);
+            if (!grp || !err) return;
+            if (errorText) {
+              grp.classList.add("has-error");
+              err.textContent = errorText;
+              isValid = false;
+            } else {
+              grp.classList.remove("has-error");
+              err.textContent = "";
+            }
+          }
+
+          setFieldError("name", name.length >= 2 ? "" : "Please enter your name (min 2 chars).");
+          setFieldError("email", /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? "" : "Please enter a valid email address.");
+          setFieldError("subject", subject.length >= 3 ? "" : "Please provide a subject (min 3 chars).");
+          setFieldError("msg", message.length >= 10 ? "" : "Message should be at least 10 characters.");
+
+          if (!isValid) return;
+
+          var mailtoUrl = "mailto:ravneetkaur62429@gmail.com?subject=" +
+            encodeURIComponent("[Portfolio Inquiry] " + subject) +
+            "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
+
+          feedback.className = "form-feedback-banner success show";
+          feedback.innerHTML = '<strong>Message Prepared!</strong> Opening your email client to send directly to <code>ravneetkaur62429@gmail.com</code>.<br>' +
+            '<a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;display:inline-block;margin-top:0.4rem;">Click here if your client does not open automatically &rarr;</a>';
+
+          window.location.href = mailtoUrl;
+        });
+      }
+
+      // Set current year
+      var yr = document.getElementById("currentYear");
+      if (yr) yr.textContent = new Date().getFullYear();
+
+      // ============================================================
+      // 10. INTERACTIVE ANALYTICS DASHBOARD ENGINE (SVG + DATA GEN)
+      // ============================================================
+      var dateFilter = document.getElementById("dateRangeFilter");
+      var catFilter = document.getElementById("categoryFilter");
+      var resetDashBtn = document.getElementById("resetDashFilters");
+
+      var kpiTotalEl = document.getElementById("kpiTotalSessions");
+      var kpiAvgEl = document.getElementById("kpiDailyAvg");
+      var kpiPeakEl = document.getElementById("kpiPeakDay");
+      var kpiCatsEl = document.getElementById("kpiActiveSegments");
+      var kpiTotalDelta = document.getElementById("kpiTotalDelta");
+      var kpiAvgDelta = document.getElementById("kpiAvgDelta");
+
+      var tsSvg = document.getElementById("tsChartSvg");
+      var catSvg = document.getElementById("catChartSvg");
+      var distSvg = document.getElementById("distChartSvg");
+
+      var tsTooltip = document.getElementById("tsTooltip");
+      var catTooltip = document.getElementById("catTooltip");
+      var distTooltip = document.getElementById("distTooltip");
+
+      var tsWrapper = document.getElementById("tsChartWrapper");
+      var catWrapper = document.getElementById("catChartWrapper");
+      var distWrapper = document.getElementById("distChartWrapper");
+
+      if (!tsSvg) return;
+
+      var SVG_NS = "http://www.w3.org/2000/svg";
+      var DOMAIN_CATS = ["Python", "SQL", "Power BI", "Machine Learning"];
+      var DOMAIN_COLORS = {
+        "Python": "#22d3ee",
+        "SQL": "#3b82f6",
+        "Power BI": "#8b5cf6",
+        "Machine Learning": "#10b981"
+      };
+
+      // Deterministic PRNG for sample data reproducibility
+      function pseudoRandom(seed) {
+        return function () {
+          seed = (seed + 0x6D2B79F5) | 0;
+          var t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+      var rand = pseudoRandom(20261127);
+
+      function generateSampleData() {
+        var baseVolume = { "Python": 62, "SQL": 48, "Power BI": 42, "Machine Learning": 36 };
+        var totalDays = 90;
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+        var dataset = [];
+
+        for (var i = totalDays - 1; i >= 0; i--) {
+          var dateObj = new Date(today);
+          dateObj.setDate(today.getDate() - i);
+          var dayOfWeek = dateObj.getDay();
+          var weekendBoost = (dayOfWeek === 0 || dayOfWeek === 6) ? 1.15 : 1.0;
+          var trend = 1 + (totalDays - i) / totalDays * 0.35;
+
+          DOMAIN_CATS.forEach(function (cat) {
+            var variance = 0.65 + rand() * 0.75;
+            var val = Math.round(baseVolume[cat] * weekendBoost * trend * variance);
+            dataset.push({ date: dateObj, category: cat, value: val });
+          });
+        }
+        return dataset;
+      }
+
+      var MASTER_DATA = generateSampleData();
+
+      function getFilteredDataset() {
+        var range = dateFilter.value;
+        var cat = catFilter.value;
+        var filtered = MASTER_DATA;
+
+        if (cat !== "all") {
+          filtered = filtered.filter(function (r) { return r.category === cat; });
+        }
+        if (range !== "all") {
+          var days = parseInt(range, 10);
+          var cutoff = new Date();
+          cutoff.setHours(0, 0, 0, 0);
+          cutoff.setDate(cutoff.getDate() - (days - 1));
+          filtered = filtered.filter(function (r) { return r.date >= cutoff; });
+        }
+        return filtered;
+      }
+
+      function computeDailyAggregates(data) {
+        var map = {};
+        data.forEach(function (r) {
+          var time = r.date.getTime();
+          map[time] = (map[time] || 0) + r.value;
+        });
+        return Object.keys(map).map(function (k) {
+          return { date: new Date(parseInt(k, 10)), value: map[k] };
+        }).sort(function (a, b) { return a.date - b.date; });
+      }
+
+      function createSvgElement(tag, attrs) {
+        var elem = document.createElementNS(SVG_NS, tag);
+        if (attrs) {
+          for (var key in attrs) {
+            if (key === "text") elem.textContent = attrs[key];
+            else elem.setAttribute(key, attrs[key]);
+          }
+        }
+        return elem;
+      }
+
+      function bindTooltip(hitArea, tipElem, wrapElem, textCallback) {
+        function move(e) {
+          tipElem.innerHTML = textCallback();
+          tipElem.style.opacity = "1";
+          var wrapRect = wrapElem.getBoundingClientRect();
+          var hitRect = hitArea.getBoundingClientRect();
+          var left = hitRect.left - wrapRect.left + hitRect.width / 2;
+          var top = hitRect.top - wrapRect.top;
+          tipElem.style.left = left + "px";
+          tipElem.style.top = top + "px";
+        }
+        hitArea.addEventListener("mouseenter", move);
+        hitArea.addEventListener("mousemove", move);
+        hitArea.addEventListener("mouseleave", function () {
+          tipElem.style.opacity = "0";
+        });
+      }
+
+      // Draw Time Series
+      function renderTimeSeries(data) {
+        tsSvg.innerHTML = "";
+        var W = 650, H = 250;
+        var pad = { top: 20, right: 25, bottom: 40, left: 50 };
+        tsSvg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+        var series = computeDailyAggregates(data);
+        if (!series.length) return;
+
+        var values = series.map(function (d) { return d.value; });
+        var maxVal = Math.max.apply(null, values);
+        var yMax = Math.ceil((maxVal * 1.1) / 20) * 20;
+
+        var innerW = W - pad.left - pad.right;
+        var innerH = H - pad.top - pad.bottom;
+
+        function getX(i) {
+          return pad.left + (series.length === 1 ? innerW / 2 : (i / (series.length - 1)) * innerW);
+        }
+        function getY(v) {
+          return pad.top + innerH - (v / yMax) * innerH;
+        }
+
+        // Horizontal Gridlines & Y-Axis
+        for (var step = 0; step <= 4; step++) {
+          var gridVal = Math.round((yMax * step) / 4);
+          var yPos = getY(gridVal);
+          tsSvg.appendChild(createSvgElement("line", {
+            class: "chart-gridline",
+            x1: pad.left, y1: yPos, x2: W - pad.right, y2: yPos
+          }));
+          tsSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: pad.left - 10, y: yPos + 3.5,
+            "text-anchor": "end",
+            text: gridVal.toLocaleString()
+          }));
+        }
+
+        // X-Axis Labels (Start, Middle, End)
+        [0, Math.floor((series.length - 1) / 2), series.length - 1].forEach(function (idx) {
+          var d = series[idx];
+          if (!d) return;
+          var label = d.date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+          tsSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: getX(idx), y: H - 12,
+            "text-anchor": "middle",
+            text: label
+          }));
+        });
+
+        // Path Generators
+        var lineD = series.map(function (pt, i) {
+          return (i === 0 ? "M" : "L") + getX(i).toFixed(1) + "," + getY(pt.value).toFixed(1);
+        }).join(" ");
+
+        var areaD = lineD + " L" + getX(series.length - 1).toFixed(1) + "," + getY(0).toFixed(1) +
+          " L" + getX(0).toFixed(1) + "," + getY(0).toFixed(1) + " Z";
+
+        // Defs & Gradient
+        var defs = createSvgElement("defs");
+        var grad = createSvgElement("linearGradient", { id: "tsAreaGradient", x1: "0", y1: "0", x2: "0", y2: "1" });
+        grad.appendChild(createSvgElement("stop", { offset: "0%", "stop-color": "#22d3ee", "stop-opacity": "0.38" }));
+        grad.appendChild(createSvgElement("stop", { offset: "100%", "stop-color": "#22d3ee", "stop-opacity": "0" }));
+        defs.appendChild(grad);
+        tsSvg.appendChild(defs);
+
+        // Area & Line
+        tsSvg.appendChild(createSvgElement("path", { d: areaD, fill: "url(#tsAreaGradient)" }));
+        tsSvg.appendChild(createSvgElement("path", {
+          d: lineD, fill: "none", stroke: "#22d3ee", "stroke-width": "2.4",
+          "stroke-linecap": "round", "stroke-linejoin": "round"
+        }));
+
+        // Interactive Tooltip Hit Areas & Circles
+        series.forEach(function (pt, i) {
+          var cx = getX(i);
+          var cy = getY(pt.value);
+
+          var hit = createSvgElement("rect", {
+            x: cx - 8, y: pad.top, width: 16, height: innerH, fill: "transparent", "pointer-events": "all"
+          });
+          hit.style.cursor = "pointer";
+
+          bindTooltip(hit, tsTooltip, tsWrapper, function () {
+            var formattedDate = pt.date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+            return formattedDate + "<br><strong>" + pt.value.toLocaleString() + "</strong> sessions logged";
+          });
+
+          tsSvg.appendChild(hit);
+          tsSvg.appendChild(createSvgElement("circle", {
+            cx: cx, cy: cy, r: 3.5, fill: "#0f1628", stroke: "#22d3ee", "stroke-width": 2
+          }));
+        });
+      }
+
+      // Draw Category Breakdown
+      function renderCategoryBreakdown(data) {
+        catSvg.innerHTML = "";
+        var W = 380, H = 250;
+        var pad = { top: 20, right: 35, bottom: 20, left: 105 };
+        catSvg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+        var totals = {};
+        data.forEach(function (r) {
+          totals[r.category] = (totals[r.category] || 0) + r.value;
+        });
+
+        var cats = Object.keys(totals);
+        if (!cats.length) return;
+
+        var maxTotal = Math.max.apply(null, cats.map(function (c) { return totals[c]; }));
+        var innerH = H - pad.top - pad.bottom;
+        var rowHeight = innerH / cats.length;
+        var barHeight = Math.min(24, rowHeight * 0.58);
+        var availableW = W - pad.left - pad.right;
+
+        cats.forEach(function (cat, i) {
+          var cy = pad.top + i * rowHeight + rowHeight / 2;
+          var val = totals[cat];
+          var barW = maxTotal > 0 ? (val / maxTotal) * availableW : 0;
+          var color = DOMAIN_COLORS[cat] || "#22d3ee";
+
+          // Label
+          catSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: pad.left - 12, y: cy + 4,
+            "text-anchor": "end",
+            text: cat
+          }));
+
+          // Background Track
+          catSvg.appendChild(createSvgElement("rect", {
+            x: pad.left, y: cy - barHeight / 2,
+            width: availableW, height: barHeight,
+            rx: 4, fill: "rgba(148, 163, 184, 0.08)"
+          }));
+
+          // Fill Bar
+          var bar = createSvgElement("rect", {
+            x: pad.left, y: cy - barHeight / 2,
+            width: Math.max(barW, 3), height: barHeight,
+            rx: 4, fill: color
+          });
+          catSvg.appendChild(bar);
+
+          // Value Label
+          catSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: pad.left + Math.max(barW, 3) + 8, y: cy + 4,
+            "text-anchor": "start",
+            text: val.toLocaleString()
+          }));
+
+          // Interactive Hit Area
+          var hit = createSvgElement("rect", {
+            x: pad.left, y: cy - barHeight, width: availableW, height: barHeight * 2,
+            fill: "transparent", "pointer-events": "all"
+          });
+          hit.style.cursor = "pointer";
+
+          bindTooltip(hit, catTooltip, catWrapper, function () {
+            var percent = maxTotal > 0 ? ((val / maxTotal) * 100).toFixed(1) : 0;
+            return "<strong>" + cat + "</strong>: " + val.toLocaleString() + " (" + percent + "% relative)";
+          });
+
+          catSvg.appendChild(hit);
+        });
+      }
+
+      // Draw Distribution Histogram
+      function renderDistribution(data) {
+        distSvg.innerHTML = "";
+        var W = 650, H = 180;
+        var pad = { top: 20, right: 25, bottom: 35, left: 50 };
+        distSvg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+        var series = computeDailyAggregates(data);
+        if (!series.length) return;
+
+        var vals = series.map(function (s) { return s.value; });
+        var minVal = Math.min.apply(null, vals);
+        var maxVal = Math.max.apply(null, vals);
+
+        var numBins = 7;
+        var binSize = Math.max(1, Math.ceil((maxVal - minVal + 1) / numBins));
+        var bins = new Array(numBins).fill(0);
+
+        vals.forEach(function (v) {
+          var bIdx = Math.min(numBins - 1, Math.floor((v - minVal) / binSize));
+          bins[bIdx]++;
+        });
+
+        var maxCount = Math.max.apply(null, bins.concat([1]));
+        var innerW = W - pad.left - pad.right;
+        var innerH = H - pad.top - pad.bottom;
+        var barSlot = innerW / numBins;
+
+        // Gridlines
+        for (var step = 0; step <= 3; step++) {
+          var countVal = Math.round((maxCount * step) / 3);
+          var y = pad.top + innerH - (countVal / maxCount) * innerH;
+          distSvg.appendChild(createSvgElement("line", {
+            class: "chart-gridline",
+            x1: pad.left, y1: y, x2: W - pad.right, y2: y
+          }));
+          distSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: pad.left - 10, y: y + 3.5,
+            "text-anchor": "end",
+            text: countVal.toString()
+          }));
+        }
+
+        // Draw Bins
+        bins.forEach(function (count, i) {
+          var barH = maxCount > 0 ? (count / maxCount) * innerH : 0;
+          var x = pad.left + i * barSlot + barSlot * 0.12;
+          var y = pad.top + innerH - barH;
+          var width = barSlot * 0.76;
+
+          var rect = createSvgElement("rect", {
+            x: x, y: y, width: width, height: Math.max(barH, 1),
+            rx: 3, fill: "#8b5cf6", opacity: "0.85"
+          });
+          distSvg.appendChild(rect);
+
+          // Bin Label
+          var lowRange = minVal + i * binSize;
+          var highRange = lowRange + binSize - 1;
+          distSvg.appendChild(createSvgElement("text", {
+            class: "axis",
+            x: pad.left + i * barSlot + barSlot / 2, y: H - 10,
+            "text-anchor": "middle",
+            text: lowRange + "–" + highRange
+          }));
+
+          // Interactive Hit Area
+          var hit = createSvgElement("rect", {
+            x: pad.left + i * barSlot, y: pad.top, width: barSlot, height: innerH,
+            fill: "transparent", "pointer-events": "all"
+          });
+          hit.style.cursor = "pointer";
+
+          bindTooltip(hit, distTooltip, distWrapper, function () {
+            return "Volume " + lowRange + "–" + highRange + " sessions<br><strong>" + count + "</strong> days observed";
+          });
+
+          distSvg.appendChild(hit);
+        });
+      }
+
+      function updateDashboard() {
+        var filteredData = getFilteredDataset();
+
+        // Compute KPIs
+        var total = 0;
+        var dayMap = {};
+        var uniqueCats = {};
+        var peak = 0;
+
+        filteredData.forEach(function (row) {
+          total += row.value;
+          var time = row.date.getTime();
+          dayMap[time] = (dayMap[time] || 0) + row.value;
+          uniqueCats[row.category] = true;
+        });
+
+        var dayCount = Object.keys(dayMap).length;
+        var avg = dayCount > 0 ? total / dayCount : 0;
+        for (var k in dayMap) {
+          if (dayMap[k] > peak) peak = dayMap[k];
+        }
+
+        kpiTotalEl.textContent = total.toLocaleString();
+        kpiAvgEl.textContent = avg.toFixed(1);
+        kpiPeakEl.textContent = peak.toLocaleString();
+        kpiCatsEl.textContent = Object.keys(uniqueCats).length.toString();
+
+        renderTimeSeries(filteredData);
+        renderCategoryBreakdown(filteredData);
+        renderDistribution(filteredData);
+      }
+
+      window.__redrawDashboard = updateDashboard;
+
+      dateFilter.addEventListener("change", updateDashboard);
+      catFilter.addEventListener("change", updateDashboard);
+      if (resetDashBtn) {
+        resetDashBtn.addEventListener("click", function () {
+          dateFilter.value = "60";
+          catFilter.value = "all";
+          updateDashboard();
+        });
+      }
+
+      updateDashboard();
+    })();
+  </script>
 </body>
 </html>
