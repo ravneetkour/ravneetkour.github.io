@@ -3270,8 +3270,8 @@ MoM_Volume_Growth =
 
           <!-- Contact Form -->
           <div class="contact-form-box reveal" data-delay="1">
-            <!-- Formspree Endpoint: Replace YOUR_FORMSPREE_ID with your Formspree Form ID from https://formspree.io/ -->
-            <form id="portfolioContactForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" novalidate>
+            <!-- Formspree Endpoint connected: https://formspree.io/f/xkjreael -->
+            <form id="portfolioContactForm" action="https://formspree.io/f/xkjreael" method="POST" novalidate>
               <!-- Formspree Anti-Spam Honeypot Field -->
               <input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off" aria-hidden="true">
               <input type="hidden" name="_subject" id="formSubjectHidden" value="New Portfolio Inquiry - Ravneet Kaur">
@@ -3279,34 +3279,34 @@ MoM_Volume_Growth =
               <div class="form-row">
                 <div class="form-group" id="grp-name">
                   <label for="formName">Your Name <span class="req">*</span></label>
-                  <input type="text" id="formName" name="name" placeholder="e.g. Sarah Jenkins" required>
-                  <span class="field-error" id="err-name"></span>
+                  <input type="text" id="formName" name="name" placeholder="e.g. Sarah Jenkins" data-fs-field required>
+                  <span class="field-error" id="err-name" data-fs-error="name"></span>
                 </div>
                 <div class="form-group" id="grp-email">
                   <label for="formEmail">Email Address <span class="req">*</span></label>
-                  <input type="email" id="formEmail" name="email" placeholder="sarah@example.com" required>
-                  <span class="field-error" id="err-email"></span>
+                  <input type="email" id="formEmail" name="email" placeholder="sarah@example.com" data-fs-field required>
+                  <span class="field-error" id="err-email" data-fs-error="email"></span>
                 </div>
               </div>
 
               <div class="form-group" id="grp-subject">
                 <label for="formSubject">Subject <span class="req">*</span></label>
-                <input type="text" id="formSubject" name="subject" placeholder="Data Analyst Opportunity / Consulting Inquiry" required>
-                <span class="field-error" id="err-subject"></span>
+                <input type="text" id="formSubject" name="subject" placeholder="Data Analyst Opportunity / Consulting Inquiry" data-fs-field required>
+                <span class="field-error" id="err-subject" data-fs-error="subject"></span>
               </div>
 
               <div class="form-group" id="grp-msg">
                 <label for="formMessage">Message <span class="req">*</span></label>
-                <textarea id="formMessage" name="message" placeholder="Provide details on the role, project goals, timeline, or analytics requirements..." required></textarea>
-                <span class="field-error" id="err-msg"></span>
+                <textarea id="formMessage" name="message" placeholder="Provide details on the role, project goals, timeline, or analytics requirements..." data-fs-field required></textarea>
+                <span class="field-error" id="err-msg" data-fs-error="message"></span>
               </div>
 
-              <button type="submit" class="btn btn-primary" id="formSubmitBtn" style="width: 100%;">
+              <button type="submit" class="btn btn-primary" id="formSubmitBtn" data-fs-submit-btn style="width: 100%;">
                 <span class="btn-text">Send Message via Formspree</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
               </button>
 
-              <div class="form-feedback-banner" id="formFeedback"></div>
+              <div class="form-feedback-banner" id="formFeedback" data-fs-success data-fs-error></div>
             </form>
           </div>
         </div>
@@ -3669,30 +3669,15 @@ MoM_Volume_Growth =
           var endpoint = contactForm.getAttribute("action");
           var formData = new FormData(contactForm);
 
-          // If endpoint is still placeholder, prompt user and open mailto
-          if (endpoint.indexOf("YOUR_FORMSPREE_ID") !== -1) {
-            var mailtoUrl = "mailto:ravneetkaur62429@gmail.com?subject=" +
-              encodeURIComponent("[Portfolio Inquiry] " + subject) +
-              "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
-
-            feedback.className = "form-feedback-banner success show";
-            feedback.innerHTML = '<strong>Formspree Ready:</strong> To receive form messages directly without opening an email client, create a free form at <a href="https://formspree.io/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:underline;font-weight:700;">formspree.io</a> and replace <code>YOUR_FORMSPREE_ID</code> in <code>index.html</code>.<br><br>' +
-              'In the meantime, your message is pre-filled: <a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;">Click here to send immediately via Email &rarr;</a>';
-            window.location.href = mailtoUrl;
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalBtnHtml;
-            return;
-          }
-
-          // Real Formspree AJAX Submission
-          fetch(endpoint, {
+          // Formspree AJAX Submission
+          fetch("https://formspree.io/f/xkjreael", {
             method: "POST",
             body: formData,
             headers: { "Accept": "application/json" }
           }).then(function (response) {
             if (response.ok) {
               feedback.className = "form-feedback-banner success show";
-              feedback.innerHTML = '<strong>Message Sent!</strong> Thank you ' + name + ', your inquiry has been successfully delivered via Formspree. I will reply to <code>' + email + '</code> as soon as possible.';
+              feedback.innerHTML = '<strong>Message Sent!</strong> Thank you ' + name + ', your inquiry has been successfully delivered to Ravneet via Formspree. I will reply to <code>' + email + '</code> as soon as possible.';
               contactForm.reset();
             } else {
               return response.json().then(function (data) {
@@ -3706,8 +3691,8 @@ MoM_Volume_Growth =
               "&body=" + encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message);
 
             feedback.className = "form-feedback-banner success show";
-            feedback.innerHTML = '<strong>Delivery Handshake:</strong> Formspree reported: <em>' + (error.message || "Temporary connection issue") + '</em>.<br>' +
-              '<a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;display:inline-block;margin-top:0.4rem;">Click here to deliver via direct Email &rarr;</a>';
+            feedback.innerHTML = '<strong>Notice:</strong> ' + (error.message || "Connection issue") + '.<br>' +
+              '<a href="' + mailtoUrl + '" style="color:var(--cyan);font-weight:700;text-decoration:underline;display:inline-block;margin-top:0.4rem;">Click here to deliver directly via your default Email Client &rarr;</a>';
           }).finally(function () {
             submitBtn.disabled = false;
             submitBtn.innerHTML = originalBtnHtml;
